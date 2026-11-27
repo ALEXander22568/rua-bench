@@ -1,0 +1,13 @@
+{
+ "task_id": "20-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the two client profiles on Jim's desk and put them to the clipboard.",
+ "call_limit": 200,
+ "scene": "scenes/scene20/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

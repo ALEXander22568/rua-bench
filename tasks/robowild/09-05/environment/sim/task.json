@@ -1,0 +1,13 @@
+{
+ "task_id": "09-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find all empty test tubes and place them neatly back into the test-tube rack.",
+ "call_limit": 100,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

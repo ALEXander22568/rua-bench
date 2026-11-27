@@ -1,0 +1,13 @@
+{
+ "task_id": "03-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Unplug the projector's power cable from the table socket, and close both socket covers on the conference table.",
+ "call_limit": 100,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

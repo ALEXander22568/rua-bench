@@ -1,0 +1,13 @@
+{
+ "task_id": "16-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the blue folder from the workstation drawer and put it on the manager's desk.",
+ "call_limit": 200,
+ "scene": "scenes/scene16/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

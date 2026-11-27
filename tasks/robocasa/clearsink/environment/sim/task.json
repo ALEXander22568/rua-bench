@@ -1,0 +1,14 @@
+{
+ "instruction": "Remove the broccoli and cucumber from the sink. Then move the bowl and cup from the counter to the sink for washing.",
+ "max_steps": 4950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ClearSink",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

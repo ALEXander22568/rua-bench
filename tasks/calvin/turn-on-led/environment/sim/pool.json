@@ -1,0 +1,77 @@
+[
+ {
+  "eval_index": 13,
+  "initial_state": {
+   "led": 0,
+   "lightbulb": 0,
+   "slider": "left",
+   "drawer": "open",
+   "red_block": "table",
+   "blue_block": "slider_right",
+   "pink_block": "slider_left",
+   "grasped": 0
+  },
+  "eval_sequence": [
+   "turn_on_led",
+   "close_drawer",
+   "push_red_block_right",
+   "lift_red_block_table",
+   "place_in_slider"
+  ],
+  "position": 0,
+  "state_before": {
+   "led": 0,
+   "lightbulb": 0,
+   "slider": "left",
+   "drawer": "open",
+   "red_block": "table",
+   "blue_block": "slider_right",
+   "pink_block": "slider_left",
+   "grasped": 0
+  },
+  "robot_obs": [
+   0.02586889,
+   -0.2313129,
+   0.5712808,
+   3.09045411,
+   -0.02908596,
+   1.50013585,
+   0.07999963,
+   -1.21779124,
+   1.03987629,
+   2.11978254,
+   -2.34205014,
+   -0.87015899,
+   1.64119093,
+   0.55344928,
+   1.0
+  ],
+  "scene_obs": [
+   0.28,
+   0.22,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.229995412,
+   -0.11999514,
+   0.45999001,
+   0.0,
+   0.0,
+   1.3944570830791094,
+   0.070341633,
+   0.0924044687,
+   0.460990009,
+   0.0,
+   0.0,
+   1.6739990461906258,
+   -0.240851662,
+   0.0924044687,
+   0.460990009,
+   0.0,
+   0.0,
+   1.9044720944977804
+  ],
+  "setup": []
+ }
+]

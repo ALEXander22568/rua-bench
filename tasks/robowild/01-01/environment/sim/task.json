@@ -1,0 +1,13 @@
+{
+ "task_id": "01-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Hang the keychain on the wall key holder.",
+ "call_limit": 100,
+ "scene": "scenes/scene01/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

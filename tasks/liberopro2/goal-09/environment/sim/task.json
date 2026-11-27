@@ -1,0 +1,12 @@
+{
+ "suite": "libero_goal",
+ "task_id": 9,
+ "instruction": "put the wine bottle on the rack",
+ "max_steps": 300,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

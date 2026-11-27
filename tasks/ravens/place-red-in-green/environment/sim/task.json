@@ -1,0 +1,27 @@
+{
+ "instruction": "put every red block into a green bowl, a different bowl for each block",
+ "max_steps": 10,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "place-red-in-green",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "block",
+ "fixed_label": "bowl"
+}

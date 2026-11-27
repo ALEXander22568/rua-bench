@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the mug on the counter and place it in the cabinet with the handle facing the right, like the mugs already inside.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "OrganizeMugsByHandle",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

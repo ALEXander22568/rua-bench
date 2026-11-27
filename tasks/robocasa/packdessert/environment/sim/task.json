@@ -1,0 +1,14 @@
+{
+ "instruction": "Add the cookie dough ball to the tupperware that contains the kebab skewer.",
+ "max_steps": 600,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PackDessert",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

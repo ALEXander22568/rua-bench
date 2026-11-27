@@ -1,0 +1,13 @@
+{
+ "task_id": "23-03",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Take 100g of blueberries out of the fridge, then place them on a plate in the dish rack.",
+ "call_limit": 200,
+ "scene": "scenes/scene23/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "20-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Pam is about to process some contracts on Jim's desk. Put the APPROVED and RECEIVED stamps on the wooden tray and place the tray in front of the computer.",
+ "call_limit": 100,
+ "scene": "scenes/scene20/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

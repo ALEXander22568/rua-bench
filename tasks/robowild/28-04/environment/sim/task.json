@@ -1,0 +1,13 @@
+{
+ "task_id": "28-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Replace the photo in the display stand with a photo of a parrot.",
+ "call_limit": 200,
+ "scene": "scenes/scene28/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

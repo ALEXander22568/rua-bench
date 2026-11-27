@@ -1,0 +1,13 @@
+{
+ "task_id": "05-08",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the green triangular block in the wooden geometric shape sorter to the top of the stack, while keeping the relative positions of other blocks unchanged.",
+ "call_limit": 200,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

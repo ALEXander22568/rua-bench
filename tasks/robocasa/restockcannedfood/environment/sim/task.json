@@ -1,0 +1,14 @@
+{
+ "instruction": "Restock the canned food cabinet by taking the new fresh canned food from the counter and placing it in the cabinet. Then, take the old canned food from the cabinet and place it on the counter.",
+ "max_steps": 1050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RestockCannedFood",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the smaller bowl and place it next to the appetizer plate on the dining counter, and place the larger bowl next to the plate with cooked food.",
+ "max_steps": 2700,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PortionOnSize",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

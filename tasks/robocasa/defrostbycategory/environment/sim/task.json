@@ -1,0 +1,14 @@
+{
+ "instruction": "There is a mixed pile of frozen fruits and vegetables on the counter. Locate all the frozen vegetables and place the items in a bowl on the counter. Take all the frozen fruits and defrost them in a running sink.",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DefrostByCategory",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

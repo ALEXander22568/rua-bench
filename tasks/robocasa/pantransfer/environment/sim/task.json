@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the pan and dump the vegetables in it onto the plate. Then return the pan to the stove.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PanTransfer",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

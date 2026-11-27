@@ -1,0 +1,13 @@
+{
+ "task_id": "29-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Turn on the induction cooktop and stir-fry the shrimp with a utensil until cooked.",
+ "call_limit": 200,
+ "scene": "scenes/scene29/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

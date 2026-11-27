@@ -1,0 +1,13 @@
+{
+ "task_id": "33-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take one wooden box from the top tier of the right-hand storage shelf and place it on the reception desk. Placing it on the laptop is acceptable.",
+ "call_limit": 200,
+ "scene": "scenes/scene33/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

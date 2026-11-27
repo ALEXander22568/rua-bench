@@ -1,0 +1,13 @@
+{
+ "task_id": "17-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the helmet from the storage-room shelf and place it upright on the reception desk beside the main entrance.",
+ "call_limit": 200,
+ "scene": "scenes/scene17/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

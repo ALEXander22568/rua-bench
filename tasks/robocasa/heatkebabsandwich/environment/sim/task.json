@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the kebab skewer and baguette bread, and place them inside the toaster oven. Close the toaster oven door and start by setting the timer.",
+ "max_steps": 2700,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "HeatKebabSandwich",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "04-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the matching Allen key to unlock the blue box on the workbench, then open its lid.",
+ "call_limit": 200,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

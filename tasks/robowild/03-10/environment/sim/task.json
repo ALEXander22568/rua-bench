@@ -1,0 +1,13 @@
+{
+ "task_id": "03-10",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "On the side of the whiteboard facing away from the conference table, write \"XL\" in blue marker and \"ANG\" in black marker on the same line to form the string \"XLANG\".",
+ "call_limit": 200,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

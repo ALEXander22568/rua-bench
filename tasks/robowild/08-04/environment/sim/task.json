@@ -1,0 +1,13 @@
+{
+ "task_id": "08-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the pole to hang the hanger on the washing machine onto the high wall rail, then put the pole back where it was.",
+ "call_limit": 100,
+ "scene": "scenes/scene08/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

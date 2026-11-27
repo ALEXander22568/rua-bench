@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the pizza cutter from the drawer on the left and place it on the dining counter for cutting.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CutBuffetPizza",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

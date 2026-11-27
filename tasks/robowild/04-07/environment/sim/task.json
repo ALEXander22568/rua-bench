@@ -1,0 +1,13 @@
+{
+ "task_id": "04-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Pull down the height-adjustment lever and lower the adjustable stool to its minimum height.",
+ "call_limit": 100,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

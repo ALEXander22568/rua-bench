@@ -1,0 +1,13 @@
+{
+ "task_id": "10-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the Red Dead Redemption 2 game disc and place it in front of the PS5 console.",
+ "call_limit": 100,
+ "scene": "scenes/scene10/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

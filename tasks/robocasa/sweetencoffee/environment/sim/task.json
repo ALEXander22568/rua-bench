@@ -1,0 +1,14 @@
+{
+ "instruction": "Take a sugar cube from the saucer and place it inside the coffee. Then, grab milk from the fridge and place it next to the coffee on the counter to sweeten the coffee. ",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SweetenCoffee",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

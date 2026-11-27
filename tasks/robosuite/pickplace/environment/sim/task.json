@@ -1,0 +1,33 @@
+{
+ "instruction": "put each of the four objects (milk carton, bread, cereal box, can) into the compartment of the other bin that belongs to it",
+ "max_steps": 1000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PickPlace",
+ "objects": [],
+ "cameras": {
+  "front": "agentview",
+  "top": "birdview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "env_kwargs": {
+  "robots": "Panda"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "rx",
+  "ry",
+  "rz",
+  "grip"
+ ],
+ "readings": {
+  "eef_pos": "robot0_eef_pos",
+  "eef_quat": "robot0_eef_quat",
+  "gripper_qpos": "robot0_gripper_qpos"
+ },
+ "arm_names": [
+  "arm"
+ ]
+}

@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = [{ service = "sim", source = "/var/log/robosim", destination = "robosim" }]
+
+[task]
+name = "rua-bench/liberopro2-spatial-03"
+description = "LIBERO-Pro 2.0 task spatial-03: control a Franka arm through the `robo` command line tool, from RGB images only"
+keywords = ["robotics", "embodied", "robot-use", "rgb", "libero-pro-2-0", "mujoco", "robosuite"]
+
+[metadata]
+benchmark = "LIBERO-Pro 2.0"
+benchmark_task = "spatial-03"
+seed = 0
+sim_gpu = false
+
+[agent]
+timeout_sec = 10800.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 5400.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+network_mode = "public"
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "shared"
+user = "root"

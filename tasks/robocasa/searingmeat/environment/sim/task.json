@@ -1,0 +1,14 @@
+{
+ "instruction": "Grab the pan from the cabinet and place it on the front center burner on the stove. Then place the fish on the stove and turn the burner on.",
+ "max_steps": 4350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SearingMeat",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

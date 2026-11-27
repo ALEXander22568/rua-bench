@@ -1,0 +1,13 @@
+{
+ "task_id": "20-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the profile out of the blue folder and place it on the folder's cover.",
+ "call_limit": 100,
+ "scene": "scenes/scene20/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

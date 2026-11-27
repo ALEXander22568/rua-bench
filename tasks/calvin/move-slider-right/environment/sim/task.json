@@ -1,0 +1,23 @@
+{
+ "instruction": "push the sliding door to the right side",
+ "subtask": "move_slider_right",
+ "max_steps": 360,
+ "control_freq": 30,
+ "image_size": [
+  256,
+  256
+ ],
+ "cameras": {
+  "static": "static",
+  "gripper": "gripper"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "droll",
+  "dpitch",
+  "dyaw",
+  "gripper"
+ ]
+}

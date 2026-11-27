@@ -1,0 +1,16 @@
+absl-py==2.5.1
+cloudpickle==3.1.2
+etils==1.15.0
+Farama-Notifications==0.0.6
+fsspec==2026.9.0
+glfw==2.11.0
+gymnasium==1.1.1
+imageio==2.37.0
+metaworld==3.1.1
+mujoco==3.3.0
+numpy==1.26.4
+pillow==11.0.0
+PyOpenGL==3.1.10
+scipy==1.13.1
+typing_extensions==4.16.0
+zipp==4.1.2

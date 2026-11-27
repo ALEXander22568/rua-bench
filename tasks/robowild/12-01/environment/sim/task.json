@@ -1,0 +1,13 @@
+{
+ "task_id": "12-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put away the bowls from the drying rack, stacking them right-side up next to the wooden tray on the back counter.",
+ "call_limit": 100,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

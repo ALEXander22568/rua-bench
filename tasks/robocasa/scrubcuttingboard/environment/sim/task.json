@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the sponge from the counter and clean the cutting board by briefly scrubbing or pressing down on the cutting board. Once finished, release the sponge.",
+ "max_steps": 1200,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ScrubCuttingBoard",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

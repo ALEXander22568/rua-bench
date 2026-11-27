@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the toasted item on a plate.",
+ "max_steps": 600,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PickPlaceToasterToCounter",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Locate and retrieve the sponge and bar soap from the cabinet. Place them next to the sink.",
+ "max_steps": 2700,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CollectWashingSupplies",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

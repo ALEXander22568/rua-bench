@@ -1,0 +1,13 @@
+{
+ "task_id": "30-09",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Reassemble the tea tray and neatly put away the tea set.",
+ "call_limit": 200,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "37-01",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Stack the chips in the pot beside the community cards by their values, and sort the stacks from the smallest value to the largest in one line from left to right.",
+ "call_limit": 200,
+ "scene": "scenes/scene37/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

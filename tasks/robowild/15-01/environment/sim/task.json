@@ -1,0 +1,13 @@
+{
+ "task_id": "15-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Pack the clock and the laundry detergent into the large cardboard box on the table, keeping the box upright on the table and both objects fully contained below its rim.",
+ "call_limit": 100,
+ "scene": "scenes/scene15/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

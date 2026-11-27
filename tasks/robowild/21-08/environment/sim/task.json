@@ -1,0 +1,13 @@
+{
+ "task_id": "21-08",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Arrange the zebra and giraffe on the table so that their relative position and orientation match those shown in the framed picture, without knocking over any other toys.",
+ "call_limit": 100,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "03-11",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the three whiteboard magnets to secure the documents from the cabinet side by side on the board, one magnet per document.",
+ "call_limit": 200,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

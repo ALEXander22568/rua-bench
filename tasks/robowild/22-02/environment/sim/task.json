@@ -1,0 +1,13 @@
+{
+ "task_id": "22-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put a round glass cup from the rack on the coffee machine's platform, then hang the blue mug on the cup holder.",
+ "call_limit": 200,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

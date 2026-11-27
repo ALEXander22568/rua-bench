@@ -1,0 +1,14 @@
+{
+ "instruction": "Sort all alcoholic drinks to one cabinet, and non-alcoholic drinks to the other.",
+ "max_steps": 5250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "BeverageSorting",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Add butter and sugar cubes to the stand mixer bowl and then turn on the stand mixer to begin making frosting.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MixCakeFrosting",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

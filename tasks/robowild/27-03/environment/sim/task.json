@@ -1,0 +1,13 @@
+{
+ "task_id": "27-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Close the scissors, put them in the pen holder, and put one yellow pencil in the pencil case with the case closed.",
+ "call_limit": 200,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "04-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Take the shovel from the left side of the workbench and lay it flat on the upper shelf of the wooden cart underneath, making sure the entire shovel is supported and nothing hangs over the edge.",
+ "call_limit": 100,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

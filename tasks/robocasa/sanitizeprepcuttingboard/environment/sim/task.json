@@ -1,0 +1,14 @@
+{
+ "instruction": "Grab the spray bottle from the shelves, then place it next to the cutting board for sanitizing. Then grab the dish brush from the countertop next to the sink and place it next to the cutting board.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SanitizePrepCuttingBoard",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

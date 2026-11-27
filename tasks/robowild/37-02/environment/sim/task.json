@@ -1,0 +1,13 @@
+{
+ "task_id": "37-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the chip rake to pull all the left-most player's chips behind (not bet) to the black dealer tray in front of you.",
+ "call_limit": 100,
+ "scene": "scenes/scene37/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

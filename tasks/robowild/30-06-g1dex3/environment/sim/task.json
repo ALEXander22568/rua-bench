@@ -1,0 +1,13 @@
+{
+ "task_id": "30-06",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Sort the chocolates into the empty compartment of the snack tray.",
+ "call_limit": 200,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

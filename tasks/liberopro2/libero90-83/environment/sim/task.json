@@ -1,0 +1,13 @@
+{
+ "suite": "libero_90",
+ "task_id": 83,
+ "instruction": "pick up the book and place it in the right compartment of the caddy",
+ "max_steps": 400,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "bddl": "/opt/lp2src/libero90/libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl"
+}

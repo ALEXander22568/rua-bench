@@ -1,0 +1,13 @@
+{
+ "task_id": "10-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place the books on the right upright in the white storage box on the bottom shelf of the cabinet.",
+ "call_limit": 200,
+ "scene": "scenes/scene10/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "25-02",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Take the crystal commemorative award labeled \"INNOVATION CHALLENGE 2026 WINNER\" from the honor wall and put it inside the meeting-room safe. The safe combination is 62.",
+ "call_limit": 200,
+ "scene": "scenes/scene25/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

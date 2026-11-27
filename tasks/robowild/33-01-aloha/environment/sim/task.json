@@ -1,0 +1,13 @@
+{
+ "task_id": "33-01",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Take one long board from the storage-room lumber rack to the repair room. Leave it standing upright, leaning against the wall immediately to the left of the inside doorway, without blocking the doorway.",
+ "call_limit": 200,
+ "scene": "scenes/scene33/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

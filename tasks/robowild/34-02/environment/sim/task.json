@@ -1,0 +1,13 @@
+{
+ "task_id": "34-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the AirPods back into their charging case.",
+ "call_limit": 100,
+ "scene": "scenes/scene34/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

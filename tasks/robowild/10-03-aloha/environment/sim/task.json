@@ -1,0 +1,13 @@
+{
+ "task_id": "10-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Assemble the two mouse standees, stand them upright, and place them in front of the Switch dock.",
+ "call_limit": 100,
+ "scene": "scenes/scene10/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

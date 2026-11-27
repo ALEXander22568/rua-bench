@@ -1,0 +1,13 @@
+{
+ "task_id": "12-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Sort the stacked paper cups on the front counter into neat stacks by color, with their openings facing upward.",
+ "call_limit": 200,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the pan on the front center burner on the stove. Then place the tomato and the onion in the pan and turn on the front center burner.",
+ "max_steps": 3450,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SimmeringSauce",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

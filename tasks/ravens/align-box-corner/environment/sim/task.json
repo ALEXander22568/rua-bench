@@ -1,0 +1,27 @@
+{
+ "instruction": "put the brown box on the green L-shaped corner marker so that two of the box's corners and edges line up with the marker",
+ "max_steps": 3,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "align-box-corner",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "box",
+ "fixed_label": "corner marker"
+}

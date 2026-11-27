@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the butter from the fridge and place it on a plate on the dining table. Then retrieve the butter knife by the fridge and place it near the plate.",
+ "max_steps": 4050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SetupButterPlate",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

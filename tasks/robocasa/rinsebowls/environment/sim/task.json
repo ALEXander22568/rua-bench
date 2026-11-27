@@ -1,0 +1,14 @@
+{
+ "instruction": "Rinse each bowl for a few seconds and place them down in the sink or on the counter.",
+ "max_steps": 2850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RinseBowls",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

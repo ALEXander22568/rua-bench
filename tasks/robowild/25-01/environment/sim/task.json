@@ -1,0 +1,13 @@
+{
+ "task_id": "25-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the blue Project Plan document from the employee's desk to the desktop in the boss's office.",
+ "call_limit": 200,
+ "scene": "scenes/scene25/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

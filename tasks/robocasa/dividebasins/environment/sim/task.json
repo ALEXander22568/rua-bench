@@ -1,0 +1,14 @@
+{
+ "instruction": "Move any existing items from the left basin to the right basin for drying. Then move the glass cup from the counter to the left basin of the sink for washing.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DivideBasins",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

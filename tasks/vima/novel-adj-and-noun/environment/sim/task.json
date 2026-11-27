@@ -1,0 +1,34 @@
+{
+ "instruction": "This is a zup [image prompt_dragged_obj]. This is a blicket [image prompt_base_obj]. [image prompt_demo_blicker_obj_1] is kobar than [image prompt_demo_less_blicker_obj_1]. [image prompt_demo_blicker_obj_2] is kobar than [image prompt_demo_less_blicker_obj_2]. [image prompt_demo_blicker_obj_3] is kobar than [image prompt_demo_less_blicker_obj_3]. Put the kobar zup into the blicket.\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 3,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "novel_adj_and_noun",
+ "partition": "novel_task_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "This is a zup {dragged_obj}. This is a blicket {base_obj}. {demo_blicker_obj_1} is kobar than {demo_less_blicker_obj_1}. {demo_blicker_obj_2} is kobar than {demo_less_blicker_obj_2}. {demo_blicker_obj_3} is kobar than {demo_less_blicker_obj_3}. Put the kobar zup into the blicket.",
+ "prompt_cameras": [
+  "prompt_demo_blicker_obj_1",
+  "prompt_demo_less_blicker_obj_1",
+  "prompt_demo_blicker_obj_2",
+  "prompt_demo_less_blicker_obj_2",
+  "prompt_demo_blicker_obj_3",
+  "prompt_demo_less_blicker_obj_3",
+  "prompt_base_obj",
+  "prompt_dragged_obj"
+ ]
+}

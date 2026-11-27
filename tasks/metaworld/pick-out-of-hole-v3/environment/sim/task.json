@@ -1,0 +1,61 @@
+{
+ "instruction": "pick the puck up out of the hole and hold it at the point (x 0.036, y 0.562, z 0.257) m",
+ "max_steps": 500,
+ "control_freq": 80,
+ "image_size": 256,
+ "env": "pick-out-of-hole-v3",
+ "look_at": {
+  "corner": [
+   [
+    0.0,
+    1.45,
+    0.6
+   ],
+   [
+    0.0,
+    0.68,
+    0.05
+   ],
+   45.0
+  ],
+  "corner2": [
+   [
+    0.95,
+    0.62,
+    0.5
+   ],
+   [
+    0.0,
+    0.68,
+    0.05
+   ],
+   45.0
+  ],
+  "corner3": [
+   [
+    0.0,
+    0.66,
+    1.25
+   ],
+   [
+    0.0,
+    0.67,
+    0.0
+   ],
+   45.0
+  ]
+ },
+ "objects": [],
+ "cameras": {
+  "front": "corner",
+  "side": "corner2",
+  "top": "corner3",
+  "wrist": "behindGripper"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "grip"
+ ]
+}

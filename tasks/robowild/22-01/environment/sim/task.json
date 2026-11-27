@@ -1,0 +1,13 @@
+{
+ "task_id": "22-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the pizza server to place one slice from the open pizza box onto the empty white plate.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

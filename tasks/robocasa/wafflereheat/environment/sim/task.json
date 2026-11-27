@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the microwave, place the bowl with waffle inside the microwave, then close the microwave door and turn it on.",
+ "max_steps": 4050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "WaffleReheat",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

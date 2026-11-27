@@ -1,0 +1,13 @@
+{
+ "task_id": "35-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the beer bottles scattered beside the beer dispenser into the wooden crate, keeping the crate on its original shelf level.",
+ "call_limit": 200,
+ "scene": "scenes/scene35/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

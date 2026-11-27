@@ -1,0 +1,14 @@
+{
+ "instruction": "Organize the utensils by type. Pick up the wooden spoons from the counter and place them in the open cabinet. Then pick up the metallic utensils from the counter and place them in the open drawer.",
+ "max_steps": 5100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ArrangeUtensilsByType",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

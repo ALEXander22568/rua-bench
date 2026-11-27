@@ -1,0 +1,13 @@
+{
+ "task_id": "33-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the spare-parts carton from the lower tier of the repair-room cart and put it in the cleared left-hand space on the second shelf from the bottom of the right-hand storage rack.",
+ "call_limit": 200,
+ "scene": "scenes/scene33/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

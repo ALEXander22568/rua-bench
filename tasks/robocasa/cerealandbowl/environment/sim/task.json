@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet. Pick the cereal and bowl from the cabinet and place them on the counter next to the milk. Then close the cabinet.",
+ "max_steps": 4350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CerealAndBowl",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

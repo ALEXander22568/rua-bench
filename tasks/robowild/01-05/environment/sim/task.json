@@ -1,0 +1,13 @@
+{
+ "task_id": "01-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Gather the loose items from the top of the cabinet, including the wallet, coins, keys, cosmetics, transit card, and glasses, and place them in the tray",
+ "call_limit": 200,
+ "scene": "scenes/scene01/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

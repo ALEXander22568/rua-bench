@@ -1,0 +1,13 @@
+{
+ "task_id": "34-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Return the magazine from the keyboard to the front slot of the leather holder on the right cabinet.",
+ "call_limit": 100,
+ "scene": "scenes/scene34/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "27-06",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Place the bookmark between the notebook's pages with its end protruding from the top edge, then close the notebook",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

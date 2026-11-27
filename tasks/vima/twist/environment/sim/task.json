@@ -1,0 +1,32 @@
+{
+ "instruction": "\"Twist\" is defined as rotating object a specific angle. For examples: From [image prompt_before_twist_1] to [image prompt_after_twist_1]. From [image prompt_before_twist_2] to [image prompt_after_twist_2]. From [image prompt_before_twist_3] to [image prompt_after_twist_3]. Now twist all red and yellow polka dot objects.\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 5,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "twist",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "\"Twist\" is defined as rotating object a specific angle. For examples: From {before_twist_1} to {after_twist_1}. From {before_twist_2} to {after_twist_2}. From {before_twist_3} to {after_twist_3}. Now twist all red and yellow polka dot objects.",
+ "prompt_cameras": [
+  "prompt_before_twist_1",
+  "prompt_after_twist_1",
+  "prompt_before_twist_2",
+  "prompt_after_twist_2",
+  "prompt_before_twist_3",
+  "prompt_after_twist_3"
+ ]
+}

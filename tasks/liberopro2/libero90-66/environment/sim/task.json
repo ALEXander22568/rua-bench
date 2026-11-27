@@ -1,0 +1,13 @@
+{
+ "suite": "libero_90",
+ "task_id": 66,
+ "instruction": "put the red mug on the right plate",
+ "max_steps": 400,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "bddl": "/opt/lp2src/libero90/libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_right_plate.bddl"
+}

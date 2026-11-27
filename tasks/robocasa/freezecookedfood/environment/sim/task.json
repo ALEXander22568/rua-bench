@@ -1,0 +1,14 @@
+{
+ "instruction": "Store the hot dog in the freezer for long-term storage. Close the freezer door after placing the cooked food.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FreezeCookedFood",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "instruction": "Put [image prompt_dragged_obj] into [image prompt_base_obj_1] then [image prompt_base_obj_2]. Finally restore it into its original container.\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 4,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "pick_in_order_then_restore",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "Put {dragged_obj} into {base_obj_1} then {base_obj_2}. Finally restore it into its original container.",
+ "prompt_cameras": [
+  "prompt_dragged_obj",
+  "prompt_base_obj_1",
+  "prompt_base_obj_2"
+ ]
+}

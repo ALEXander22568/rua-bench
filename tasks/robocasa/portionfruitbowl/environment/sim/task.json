@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the fruits from the plate on the dining counter and place two fruits in each bowl.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PortionFruitBowl",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

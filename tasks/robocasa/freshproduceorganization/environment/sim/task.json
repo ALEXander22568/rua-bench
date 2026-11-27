@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the pear in the correct fridge rack based on whether it is a fruit or vegetable. Finally, close the fridge door.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FreshProduceOrganization",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

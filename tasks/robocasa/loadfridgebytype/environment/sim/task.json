@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the bowl with the lemon wedge and garlic on the second highest shelf of the fridge. Place the bowl with the steak and chicken drumstick on the top shelf of the fridge.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "LoadFridgeByType",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

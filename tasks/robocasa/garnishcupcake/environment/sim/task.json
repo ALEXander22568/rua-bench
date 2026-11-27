@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the cinnamon bottle from the cabinet and place it on the dining table, next to the plate with the cupcake. Then take the chocolate from the dining counter and place it on the cupcake plate.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "GarnishCupcake",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

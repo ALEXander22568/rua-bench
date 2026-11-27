@@ -1,0 +1,14 @@
+{
+ "instruction": "There is a tray on the dining counter. Grab the cup, mug, and pitcher and place them on the tray. The pitcher may be placed next to the tray if it cannot fit the tray.",
+ "max_steps": 5850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepareDrinkStation",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "30-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Pack up the chess set.",
+ "call_limit": 200,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

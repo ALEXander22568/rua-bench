@@ -1,0 +1,13 @@
+{
+ "task_id": "35-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Tidy the counter by putting the loose cigarette butts in the ashtray and stacking the coasters neatly.",
+ "call_limit": 200,
+ "scene": "scenes/scene35/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

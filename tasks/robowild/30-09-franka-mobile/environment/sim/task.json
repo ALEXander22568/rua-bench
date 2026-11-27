@@ -1,0 +1,13 @@
+{
+ "task_id": "30-09",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Reassemble the tea tray and neatly put away the tea set.",
+ "call_limit": 200,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the tupperware containing the chicken drumstick and potato meal in the microwave. Close the microwave door and press the start button to reheat the meal.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ReheatMeal",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

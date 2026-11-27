@@ -1,0 +1,13 @@
+{
+ "task_id": "02-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the raw steak into the air fryer, close it securely, and set the temperature to 180\u00b0C.",
+ "call_limit": 100,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

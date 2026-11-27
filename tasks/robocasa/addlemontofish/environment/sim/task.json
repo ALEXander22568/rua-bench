@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the lemon wedge from the fridge and place it on the plate with fish on the dining counter.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AddLemonToFish",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

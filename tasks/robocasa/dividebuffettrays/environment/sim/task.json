@@ -1,0 +1,14 @@
+{
+ "instruction": "Gather the mushroom and garlic from the fridge and place them on a tray on the dining counter. Then gather the steaks from the fridge and place them on the other tray.",
+ "max_steps": 7200,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DivideBuffetTrays",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

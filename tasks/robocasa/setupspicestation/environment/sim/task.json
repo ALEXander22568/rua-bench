@@ -1,0 +1,14 @@
+{
+ "instruction": "Collect the paprika, mayonnaise, and shaker from the cabinet and place them next to the stove.",
+ "max_steps": 4050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SetUpSpiceStation",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

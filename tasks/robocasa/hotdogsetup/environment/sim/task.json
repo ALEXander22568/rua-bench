@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the hot dog bun to the plate on the dining table and place the condiment bottle next to that plate. Then navigate to the fridge and take the sausage and place it on the plate as well.",
+ "max_steps": 4200,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "HotDogSetup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "23-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take out three cookies and place them on a plate from the dish rack",
+ "call_limit": 200,
+ "scene": "scenes/scene23/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

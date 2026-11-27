@@ -1,0 +1,14 @@
+{
+ "env": "TakeItBack-VLA-v0",
+ "instruction": "Push the cube onto the red target, and when the target changes color, return the cube to its original position.",
+ "max_steps": 60,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Spatial",
+ "horizon": "Short"
+}

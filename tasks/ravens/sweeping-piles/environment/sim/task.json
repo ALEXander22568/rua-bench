@@ -1,0 +1,27 @@
+{
+ "instruction": "push the pile of small blocks into the green square zone with the spatula",
+ "max_steps": 20,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "sweeping-piles",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "start_x",
+  "start_y",
+  "start_z",
+  "end_x",
+  "end_y",
+  "end_z",
+  "unused"
+ ],
+ "rigid_label": "small block",
+ "fixed_label": "zone"
+}

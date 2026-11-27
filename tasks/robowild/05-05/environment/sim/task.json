@@ -1,0 +1,13 @@
+{
+ "task_id": "05-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Separate the toy block train into three sections without letting any of the blocks loaded on it fall off",
+ "call_limit": 100,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "01-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the helmet out of the cabinet and place it on the shoe bench, then set out the high-top Converse shoes side by side on the carpet directly in front of the bench so they are ready to be put on",
+ "call_limit": 200,
+ "scene": "scenes/scene01/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

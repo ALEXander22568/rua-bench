@@ -1,0 +1,13 @@
+{
+ "task_id": "32-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the shampoo bottle from the shower into the trash bin and turn off the bathroom lights.",
+ "call_limit": 200,
+ "scene": "scenes/scene32/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

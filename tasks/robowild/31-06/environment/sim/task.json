@@ -1,0 +1,13 @@
+{
+ "task_id": "31-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Sweep the leaves on the floor into the dustpan with the broom, then empty the dustpan into the trash bin.",
+ "call_limit": 200,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

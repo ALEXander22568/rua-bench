@@ -1,0 +1,27 @@
+{
+ "instruction": "Rotate the [image prompt_dragged_obj] 150 degrees.\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 3,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "rotate",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "Rotate the {dragged_obj} 150 degrees.",
+ "prompt_cameras": [
+  "prompt_dragged_obj"
+ ]
+}

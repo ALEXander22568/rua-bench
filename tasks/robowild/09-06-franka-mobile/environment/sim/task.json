@@ -1,0 +1,13 @@
+{
+ "task_id": "09-06",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Find the test tube containing the red reagent and the test tube containing the blue reagent, and pour both liquids into the beaker to mix them.",
+ "call_limit": 100,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

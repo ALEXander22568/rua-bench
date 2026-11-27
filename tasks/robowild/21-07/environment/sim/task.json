@@ -1,0 +1,13 @@
+{
+ "task_id": "21-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take apart the toy track and put all the track pieces into the upper-right drawer.",
+ "call_limit": 200,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "27-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place the bookmark between the notebook's pages with its end protruding from the top edge, then close the notebook",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

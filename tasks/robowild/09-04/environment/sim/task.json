@@ -1,0 +1,13 @@
+{
+ "task_id": "09-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the HNO3 bottle, remove its cap, and keep the fume-extractor hood directly above the bottle opening, including after the cap has been removed.",
+ "call_limit": 100,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

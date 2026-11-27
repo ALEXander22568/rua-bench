@@ -1,0 +1,13 @@
+{
+ "task_id": "01-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Hang the long umbrella on the far-right hook, then lay the folding umbrella across the two hooks on the left",
+ "call_limit": 100,
+ "scene": "scenes/scene01/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

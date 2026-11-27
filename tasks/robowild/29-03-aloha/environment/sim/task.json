@@ -1,0 +1,13 @@
+{
+ "task_id": "29-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Group plates of the same type together on the platestand.",
+ "call_limit": 200,
+ "scene": "scenes/scene29/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

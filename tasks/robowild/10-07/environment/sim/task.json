@@ -1,0 +1,13 @@
+{
+ "task_id": "10-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place both PS5 game controllers on the controller stand.",
+ "call_limit": 100,
+ "scene": "scenes/scene10/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

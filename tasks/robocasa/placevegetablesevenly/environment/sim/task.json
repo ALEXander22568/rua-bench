@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the broccoli and lemon from the counter and place them inside the pan. Make sure they are evenly distributed and not overlapping each other.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceVegetablesEvenly",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

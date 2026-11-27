@@ -1,0 +1,13 @@
+{
+ "task_id": "24-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put two plums on a plate from the dish rack on the kitchen counter, and place them on the table in front of the living room sofa.",
+ "call_limit": 200,
+ "scene": "scenes/scene24/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Four empty soda cans are scattered around the kitchen. Gather all the cans and cluster them next to the stove for recycling.",
+ "max_steps": 6750,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RecycleSodaCans",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

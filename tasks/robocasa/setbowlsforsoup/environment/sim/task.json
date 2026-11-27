@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the bowls from the cabinet to the plates on the dining table.",
+ "max_steps": 5400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SetBowlsForSoup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

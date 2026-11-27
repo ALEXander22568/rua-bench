@@ -1,0 +1,13 @@
+{
+ "task_id": "09-08",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Lower and align the separatory funnel so that its outlet is within approximately 3 cm directly above the conical-flask opening, tighten the height-lock knob so the funnel stays in place, and turn the stopcock to the open position.",
+ "call_limit": 200,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

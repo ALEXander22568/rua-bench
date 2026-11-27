@@ -1,0 +1,13 @@
+{
+ "task_id": "09-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place only the red slide on the microscope stage, horizontal with the tissue over the light hole, then turn on the rear lamp and rotate the disk until the light is brightest.",
+ "call_limit": 100,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "12-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the loose coffee capsules on the countertop into the capsule box, then leave the box standing upright on the countertop.",
+ "call_limit": 100,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

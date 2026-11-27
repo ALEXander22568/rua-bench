@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the tupperware and aluminum foil from the cabinet and place them on the dining counter near the plate with lemon wedge and eggplant to prepare for storing leftovers.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepareStoringLeftovers",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

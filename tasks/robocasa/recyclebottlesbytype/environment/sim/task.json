@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the plastic bottles in the middle to the plastics group, and the glass bottles in the middle to the glass group.",
+ "max_steps": 2850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RecycleBottlesByType",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

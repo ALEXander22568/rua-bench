@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the broccoli and kiwi from the highest rack and move them to the second highest rack where the lemon wedge and chicken drumstick are located, to maximize freezer space. Close the freezer door after rearranging.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MaximizeFreezerSpace",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

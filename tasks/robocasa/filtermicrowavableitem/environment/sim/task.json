@@ -1,0 +1,14 @@
+{
+ "instruction": "Remove the peach from the bowl and place it on the small plate. Then place the bowl with only the chicken drumstick in the microwave, close the door, and press the start button to microwave the chicken drumstick.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FilterMicrowavableItem",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

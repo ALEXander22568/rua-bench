@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the cinnamon and honey bottle from the cabinet and place them next to the mug.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "OrganizeCoffeeCondiments",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

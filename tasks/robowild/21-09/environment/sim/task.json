@@ -1,0 +1,13 @@
+{
+ "task_id": "21-09",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Rest the ping-pong paddle against a ping-pong ball and keep it stable.",
+ "call_limit": 100,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

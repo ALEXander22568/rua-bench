@@ -1,0 +1,13 @@
+{
+ "task_id": "05-10",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Stack another red cylindrical block on top of the blue cylindrical block without moving any other blocks, including the blue cylindrical block.",
+ "call_limit": 100,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

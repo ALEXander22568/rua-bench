@@ -1,0 +1,13 @@
+{
+ "task_id": "04-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Hang the thirteen open-end wrenches on the workbench pegboard neatly from smallest to largest, left to right, with all wrenches showing the same side outward.",
+ "call_limit": 200,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "19-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Stand all three makeup brushes, bristles up, in the back compartment of the small wooden holder next to the white drawer organizer.",
+ "call_limit": 100,
+ "scene": "scenes/scene19/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

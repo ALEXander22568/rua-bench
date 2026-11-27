@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the fish out of the fridge, briefly rinse it in the sink, and place it on the tray next to the sink.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "WashFish",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

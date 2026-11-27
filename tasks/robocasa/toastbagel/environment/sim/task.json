@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the bagel from the plate, place it on the toaster oven rack, close the door, and set the timer.",
+ "max_steps": 2250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ToastBagel",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

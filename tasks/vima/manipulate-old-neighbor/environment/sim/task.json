@@ -1,0 +1,28 @@
+{
+ "instruction": "First put [image prompt_dragged_obj] into [image prompt_base_obj] then put the object that was previously at its west into the same [image prompt_base_obj].\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 4,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "manipulate_old_neighbor",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "First put {dragged_obj} into {base_obj} then put the object that was previously at its west into the same {base_obj}.",
+ "prompt_cameras": [
+  "prompt_dragged_obj",
+  "prompt_base_obj"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "instruction": "stack the six blocks into a pyramid on the stand: the green, blue and purple blocks in a row along the stand, the yellow and orange blocks on top of them, and the red block on top",
+ "max_steps": 12,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "stack-block-pyramid",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "block",
+ "fixed_label": "stand"
+}

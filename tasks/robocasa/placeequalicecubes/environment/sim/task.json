@@ -1,0 +1,14 @@
+{
+ "instruction": "There are four ice cubes in the ice bowl. Place two ice cubes in each glass of water.",
+ "max_steps": 2850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceEqualIceCubes",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

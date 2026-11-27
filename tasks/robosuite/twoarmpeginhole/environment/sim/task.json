@@ -1,0 +1,45 @@
+{
+ "instruction": "move the two arms so the peg on the right arm goes through the hole in the plate on the left arm",
+ "max_steps": 1000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "TwoArmPegInHole",
+ "objects": [],
+ "env_kwargs": {
+  "robots": [
+   "Panda",
+   "Panda"
+  ],
+  "env_configuration": "parallel"
+ },
+ "cameras": {
+  "front": "frontview",
+  "top": "birdview",
+  "wrist_right": "robot0_eye_in_hand",
+  "wrist_left": "robot1_eye_in_hand"
+ },
+ "action_names": [
+  "dx0",
+  "dy0",
+  "dz0",
+  "rx0",
+  "ry0",
+  "rz0",
+  "dx1",
+  "dy1",
+  "dz1",
+  "rx1",
+  "ry1",
+  "rz1"
+ ],
+ "readings": {
+  "right_eef_pos": "robot0_eef_pos",
+  "right_eef_quat": "robot0_eef_quat",
+  "left_eef_pos": "robot1_eef_pos",
+  "left_eef_quat": "robot1_eef_quat"
+ },
+ "arm_names": [
+  "right",
+  "left"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "02-06",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Remove the empty bottle from the water dispenser and place it on the floor with the opening facing up.",
+ "call_limit": 100,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

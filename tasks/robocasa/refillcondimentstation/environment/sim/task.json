@@ -1,0 +1,14 @@
+{
+ "instruction": "The dining table condiment station is running low on condiment bottle. Refill the condiment station by opening the cabinet and taking the condiment bottle from the cabinet and placing it on the dining table.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RefillCondimentStation",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

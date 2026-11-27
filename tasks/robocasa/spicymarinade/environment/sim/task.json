@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet. Place the bowl and condiment on the counter. Then place the lime and garlic on the cutting board.",
+ "max_steps": 5400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SpicyMarinade",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

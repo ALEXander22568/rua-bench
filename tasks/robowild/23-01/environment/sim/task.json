@@ -1,0 +1,13 @@
+{
+ "task_id": "23-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take all the eggs out of the egg holder in the fridge and place them on the kitchen counter.",
+ "call_limit": 200,
+ "scene": "scenes/scene23/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

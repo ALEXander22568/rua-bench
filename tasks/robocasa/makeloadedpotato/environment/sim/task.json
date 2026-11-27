@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the reheated potato from the microwave, then place the potato, cheese, and condiment on the cutting board.",
+ "max_steps": 3000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MakeLoadedPotato",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

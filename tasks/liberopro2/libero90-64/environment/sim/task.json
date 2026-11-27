@@ -1,0 +1,13 @@
+{
+ "suite": "libero_90",
+ "task_id": 64,
+ "instruction": "stack the right bowl on the left bowl and place them in the tray",
+ "max_steps": 400,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "bddl": "/opt/lp2src/libero90/libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_stack_the_right_bowl_on_the_left_bowl_and_place_them_in_the_tray.bddl"
+}

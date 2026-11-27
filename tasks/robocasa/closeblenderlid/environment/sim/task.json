@@ -1,0 +1,14 @@
+{
+ "instruction": "Close the lid blender by securely placing the lid on top.",
+ "max_steps": 900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CloseBlenderLid",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

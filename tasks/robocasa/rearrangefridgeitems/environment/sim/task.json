@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the jug and sausage from the second highest shelf to the top shelf to make space. Then, place the pitcher from the counter on the cleared second highest shelf.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RearrangeFridgeItems",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

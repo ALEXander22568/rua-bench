@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the mango and apple from the fridge and place them inside the tupperware on the counter.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PackFruitContainer",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

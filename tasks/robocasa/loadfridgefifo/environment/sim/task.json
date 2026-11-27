@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the steak on the counter behind the older steak on the same shelf of the fridge to maintain FIFO order. Close the fridge door when finished.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "LoadFridgeFifo",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

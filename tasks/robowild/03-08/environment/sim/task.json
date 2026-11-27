@@ -1,0 +1,13 @@
+{
+ "task_id": "03-08",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the caps back on the scattered whiteboard markers and place them on the whiteboard tray.",
+ "call_limit": 200,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

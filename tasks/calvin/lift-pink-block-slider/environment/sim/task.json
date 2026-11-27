@@ -1,0 +1,23 @@
+{
+ "instruction": "lift the pink block from the sliding cabinet",
+ "subtask": "lift_pink_block_slider",
+ "max_steps": 360,
+ "control_freq": 30,
+ "image_size": [
+  256,
+  256
+ ],
+ "cameras": {
+  "static": "static",
+  "gripper": "gripper"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "droll",
+  "dpitch",
+  "dyaw",
+  "gripper"
+ ]
+}

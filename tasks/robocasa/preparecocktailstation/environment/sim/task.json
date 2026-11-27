@@ -1,0 +1,14 @@
+{
+ "instruction": "There is a bowl on the dining counter. Grab a lemon wedge from the fridge and place it in the bowl. Then get the liquor bottle and glass cup from the cabinet and place them next to the bowl.",
+ "max_steps": 5250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepareCocktailStation",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

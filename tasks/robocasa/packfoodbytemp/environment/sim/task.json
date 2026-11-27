@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the cold items (lemon wedge and kiwi) from the fridge in one tupperware on the dining counter. Place the warm items (kebab skewer and hot dog) in the stove area in another tupperware. ",
+ "max_steps": 4950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PackFoodByTemp",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

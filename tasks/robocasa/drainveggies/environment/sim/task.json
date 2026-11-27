@@ -1,0 +1,14 @@
+{
+ "instruction": "Dump the lemon from the pot into the sink. Then turn on the water and wash the lemon. Then turn off the water and put the lemon back in the pot.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DrainVeggies",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

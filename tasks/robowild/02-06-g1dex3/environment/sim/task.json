@@ -1,0 +1,13 @@
+{
+ "task_id": "02-06",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Remove the empty bottle from the water dispenser and place it on the floor with the opening facing up.",
+ "call_limit": 100,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

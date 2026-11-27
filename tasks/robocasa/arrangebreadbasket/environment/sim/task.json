@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet, pick up the bread from the cabinet and place it in the basket. Then move the basket to the dining counter.",
+ "max_steps": 4350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ArrangeBreadBasket",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

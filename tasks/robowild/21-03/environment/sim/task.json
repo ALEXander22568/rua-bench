@@ -1,0 +1,13 @@
+{
+ "task_id": "21-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Arrange the pieces on the wheel sorter by size, from the largest at the bottom to the smallest at the top.",
+ "call_limit": 100,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

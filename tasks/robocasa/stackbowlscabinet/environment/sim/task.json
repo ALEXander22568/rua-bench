@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the bowls on the counter and stack them on top of one another in the open cabinet. Place the smaller bowl on top of the larger bowl.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "StackBowlsCabinet",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

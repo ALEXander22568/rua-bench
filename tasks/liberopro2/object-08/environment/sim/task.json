@@ -1,0 +1,12 @@
+{
+ "suite": "libero_object",
+ "task_id": 8,
+ "instruction": "pick the chocolate pudding and place it in the basket",
+ "max_steps": 280,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

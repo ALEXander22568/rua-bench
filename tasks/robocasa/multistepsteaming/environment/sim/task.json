@@ -1,0 +1,14 @@
+{
+ "instruction": "Turn on the sink faucet. Then move the tomato from the counter to the sink. Turn off the sink. Move the vegetable from the sink to the pot next to the stove. Finally move the pot to the rear center burner.",
+ "max_steps": 3450,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MultistepSteaming",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

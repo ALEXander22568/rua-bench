@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the carrot and mango from the fridge shelf and place them in the freezer drawer to begin freezing them.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MoveToFreezerDrawer",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

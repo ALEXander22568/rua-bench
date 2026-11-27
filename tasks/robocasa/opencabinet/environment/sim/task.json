@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet door.",
+ "max_steps": 1050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "OpenCabinet",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

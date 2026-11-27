@@ -1,0 +1,12 @@
+{
+ "suite": "libero_10",
+ "task_id": 4,
+ "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+ "max_steps": 520,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

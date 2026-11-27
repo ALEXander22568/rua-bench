@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the croissant and place it on the pan. Then turn on the stove to warm the croissant.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "WarmCroissant",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

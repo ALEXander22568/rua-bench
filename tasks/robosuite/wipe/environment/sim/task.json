@@ -1,0 +1,31 @@
+{
+ "instruction": "wipe all the dirt markings off the table",
+ "max_steps": 1000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "Wipe",
+ "objects": [],
+ "cameras": {
+  "front": "agentview",
+  "side": "sideview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "env_kwargs": {
+  "robots": "Panda"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "rx",
+  "ry",
+  "rz"
+ ],
+ "readings": {
+  "eef_pos": "robot0_eef_pos",
+  "eef_quat": "robot0_eef_quat"
+ },
+ "arm_names": [
+  "arm"
+ ]
+}

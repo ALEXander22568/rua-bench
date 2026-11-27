@@ -1,0 +1,14 @@
+{
+ "instruction": "Place both pans onto different burners. Then place the cucumber and the chicken drumstick on different pans.",
+ "max_steps": 3000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MealPrepStaging",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

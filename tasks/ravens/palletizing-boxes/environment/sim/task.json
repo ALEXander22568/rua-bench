@@ -1,0 +1,27 @@
+{
+ "instruction": "put all 18 boxes on the pallet: they are handed out one at a time, and every box has to end up stacked within the pallet's outline",
+ "max_steps": 30,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "palletizing-boxes",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "box",
+ "fixed_label": "pallet"
+}

@@ -1,0 +1,14 @@
+{
+ "env": "SeqOfColors7-Long-VLA-v0",
+ "instruction": "Observe which colored cubes appear during the cue, wait, then touch all of them in any order and press the center button.",
+ "max_steps": 1200,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Capacity",
+ "horizon": "Long"
+}

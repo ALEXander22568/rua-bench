@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the cucumber from the fridge shelf and place it in the fridge drawer.",
+ "max_steps": 600,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PickPlaceFridgeShelfToDrawer",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

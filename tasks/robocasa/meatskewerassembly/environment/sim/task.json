@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the kebab skewers from the plate to the oven tray for oven preparation.",
+ "max_steps": 1200,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MeatSkewerAssembly",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

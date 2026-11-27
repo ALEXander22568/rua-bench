@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the kettle from the counter and place it on a stove burner. Then turn the burner on.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "KettleBoiling",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

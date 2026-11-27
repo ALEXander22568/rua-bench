@@ -1,0 +1,13 @@
+{
+ "task_id": "22-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the red velvet cake on its cutting board from the mini fridge to the dining table between the pizza boxes.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

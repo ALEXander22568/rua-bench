@@ -1,0 +1,12 @@
+{
+ "suite": "libero_goal",
+ "task_id": 3,
+ "instruction": "open the top layer of the drawer and put the bowl inside",
+ "max_steps": 300,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

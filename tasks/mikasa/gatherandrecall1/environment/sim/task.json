@@ -1,0 +1,14 @@
+{
+ "env": "GatherAndRecall1-VLA-v0",
+ "instruction": "Move all cubes onto the disc. A lamp will briefly flash while you work. After all cubes are placed, press the button matching the flash color.",
+ "max_steps": 200,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Prospective",
+ "horizon": "Short"
+}

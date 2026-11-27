@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the hotdog bun from the tray and place it on the plate on the counter.",
+ "max_steps": 450,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PickPlaceToasterOvenToCounter",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

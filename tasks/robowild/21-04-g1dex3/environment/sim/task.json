@@ -1,0 +1,13 @@
+{
+ "task_id": "21-04",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Roll the six-sided dice, then move the yellow Aeroplane Chess piece by the number of spaces rolled.",
+ "call_limit": 100,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

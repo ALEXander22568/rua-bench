@@ -1,0 +1,13 @@
+{
+ "task_id": "16-03",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Put the glasses from the meeting table and the mug from the employee desk in the pantry sink.",
+ "call_limit": 200,
+ "scene": "scenes/scene16/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

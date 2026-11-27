@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.",
+ "max_steps": 750,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CheesyBread",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

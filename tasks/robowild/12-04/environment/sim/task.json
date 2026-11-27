@@ -1,0 +1,13 @@
+{
+ "task_id": "12-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take one of each type of bread from the middle shelf and place them on the preparation tray at the front counter, then close the bread cabinet door.",
+ "call_limit": 200,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

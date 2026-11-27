@@ -1,0 +1,13 @@
+{
+ "task_id": "34-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put all the electronics on the desk, except for the keyboard, mouse, light, and monitor, into the top drawer underneath the desk.",
+ "call_limit": 200,
+ "scene": "scenes/scene34/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

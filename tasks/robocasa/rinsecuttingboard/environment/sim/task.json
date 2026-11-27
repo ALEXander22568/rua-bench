@@ -1,0 +1,14 @@
+{
+ "instruction": "Turn on the sink faucet with hot water and rinse the cutting board for ten seconds, then turn off the faucet. Push the cutting board to reach the water if necessary.",
+ "max_steps": 2250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RinseCuttingBoard",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

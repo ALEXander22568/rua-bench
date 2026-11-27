@@ -1,0 +1,13 @@
+{
+ "task_id": "22-09",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Clear all the cereal rings from the high chair bowl and tray into the trash bin.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

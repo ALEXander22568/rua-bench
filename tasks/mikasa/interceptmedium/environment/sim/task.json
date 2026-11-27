@@ -1,0 +1,14 @@
+{
+ "env": "InterceptMedium-VLA-v0",
+ "instruction": "Intercept the rolling ball by moving to its path and deflecting it toward the target.",
+ "max_steps": 60,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Spatial",
+ "horizon": "Short"
+}

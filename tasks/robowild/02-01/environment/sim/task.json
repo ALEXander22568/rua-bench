@@ -1,0 +1,13 @@
+{
+ "task_id": "02-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find a fresh roll of kitchen paper towels on the counter and use it to replace the empty roll on the paper towel holder.",
+ "call_limit": 200,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

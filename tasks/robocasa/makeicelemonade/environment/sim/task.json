@@ -1,0 +1,14 @@
+{
+ "instruction": "Grab a lemon wedge from the fridge and one ice cube from the ice bowl, and put them in the glass of lemonade.",
+ "max_steps": 3000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MakeIceLemonade",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

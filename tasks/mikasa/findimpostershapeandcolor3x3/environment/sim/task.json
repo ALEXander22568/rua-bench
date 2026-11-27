@@ -1,0 +1,14 @@
+{
+ "env": "FindImposterShapeAndColor3x3-VLA-v0",
+ "instruction": "Observe the objects shown, wait, then touch the object whose shape and color combination was not present before.",
+ "max_steps": 25,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": true,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Negative",
+ "horizon": "Short"
+}

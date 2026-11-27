@@ -1,0 +1,13 @@
+{
+ "task_id": "31-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the toilet gel from the top shelf of the metal rack onto its correct shelf on the wooden rack.",
+ "call_limit": 100,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

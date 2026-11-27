@@ -1,0 +1,13 @@
+{
+ "task_id": "18-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the charcoal tongs to place a piece of cold charcoal into the grill's charcoal drawer.",
+ "call_limit": 100,
+ "scene": "scenes/scene18/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

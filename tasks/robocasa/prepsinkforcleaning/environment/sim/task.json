@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the glass cup from next to the sink to the open cabinet. Then, move the bowl with the carrot to the fridge to clear the area for faucet cleaning.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepSinkForCleaning",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

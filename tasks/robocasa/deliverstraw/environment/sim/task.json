@@ -1,0 +1,14 @@
+{
+ "instruction": "Take a straw from the drawer in front and place it inside the glass cup on the dining counter.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DeliverStraw",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

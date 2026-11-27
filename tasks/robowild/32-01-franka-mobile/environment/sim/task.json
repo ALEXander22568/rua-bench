@@ -1,0 +1,13 @@
+{
+ "task_id": "32-01",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Move both throw pillows from the sofa onto the bed.",
+ "call_limit": 200,
+ "scene": "scenes/scene32/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

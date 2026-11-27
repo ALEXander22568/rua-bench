@@ -1,0 +1,13 @@
+{
+ "task_id": "31-03",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Hang the mop and broom on the lower prongs of the two leftmost wall hooks.",
+ "call_limit": 100,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

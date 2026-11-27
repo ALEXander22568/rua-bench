@@ -1,0 +1,13 @@
+{
+ "task_id": "26-08",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the pipe wrench on the left of the workbench to grip the silver T-fitting in the bottom shelf's wooden box.",
+ "call_limit": 100,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

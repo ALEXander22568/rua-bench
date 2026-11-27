@@ -1,0 +1,14 @@
+{
+ "instruction": "The microwave is finished heating the shrimp and lime. Take the bowl containing the food and place it on the dining counter.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ReturnHeatedFood",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

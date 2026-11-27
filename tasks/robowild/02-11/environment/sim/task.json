@@ -1,0 +1,13 @@
+{
+ "task_id": "02-11",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Set the capsule timer to 60 seconds and open the air fryer after the countdown ends.",
+ "call_limit": 100,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

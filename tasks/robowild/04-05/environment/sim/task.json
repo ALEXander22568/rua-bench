@@ -1,0 +1,13 @@
+{
+ "task_id": "04-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Fit the yellow power drill with the Torx bit.",
+ "call_limit": 100,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

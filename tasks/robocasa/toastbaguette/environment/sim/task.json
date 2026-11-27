@@ -1,0 +1,14 @@
+{
+ "instruction": "Pull the toaster oven rack outwards. Pick up the baguette from the plate and place it on the toaster oven rack. Close the toaster oven door fully and set the temperature to the lowest setting.",
+ "max_steps": 3900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ToastBaguette",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

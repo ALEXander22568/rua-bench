@@ -1,0 +1,13 @@
+{
+ "task_id": "30-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Set the analog clock to the time shown on the digital clock.",
+ "call_limit": 100,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

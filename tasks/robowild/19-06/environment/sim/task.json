@@ -1,0 +1,13 @@
+{
+ "task_id": "19-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the picture frame and stand it on the table on its own.",
+ "call_limit": 200,
+ "scene": "scenes/scene19/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

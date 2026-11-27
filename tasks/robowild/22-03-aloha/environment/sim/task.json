@@ -1,0 +1,13 @@
+{
+ "task_id": "22-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Take the two golden wine bottles from the wine rack and place both standing upright directly on the dining table.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

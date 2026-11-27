@@ -1,0 +1,14 @@
+{
+ "instruction": "Transfer the clean items from the right sink basin to the dish rack for drying. Leave any dirty items in the left basin untouched.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceOnDishRack",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

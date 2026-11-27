@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the meat container that has the chicken drumstick and place it on the second highest rack of the freezer. Then take the vegetable container that has the tomato and broccoli and place it on the highest rack of the freezer.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SeparateFreezerRack",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

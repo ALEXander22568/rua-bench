@@ -1,0 +1,13 @@
+{
+ "task_id": "26-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the white battery from the left side of the lower workbench shelf onto the tabletop, then connect the battery clips correctly with red to positive and black to negative.",
+ "call_limit": 100,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

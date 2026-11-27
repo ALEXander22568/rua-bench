@@ -1,0 +1,13 @@
+{
+ "task_id": "27-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Turn the desk lamp up to its maximum brightness.",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

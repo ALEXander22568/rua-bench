@@ -1,0 +1,14 @@
+{
+ "instruction": "Restock the sink supplies by placing the sponge and soap dispenser on the counter and next to the sink. Make sure the soap dispenser is upright.",
+ "max_steps": 2250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RestockSinkSupplies",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

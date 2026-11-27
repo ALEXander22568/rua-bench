@@ -1,0 +1,13 @@
+{
+ "task_id": "27-02",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Flip open the calendar's first page and leave the calendar on the table upright.",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

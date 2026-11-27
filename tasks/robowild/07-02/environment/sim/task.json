@@ -1,0 +1,13 @@
+{
+ "task_id": "07-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the two bottles of Coke on the wooden cabinet beside the dining area and place both bottles on the patio table.",
+ "call_limit": 200,
+ "scene": "scenes/scene07/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

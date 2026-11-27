@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the food items out of the sink and into the colander.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ClearFoodWaste",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

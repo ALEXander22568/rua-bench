@@ -1,0 +1,13 @@
+{
+ "task_id": "35-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the three bottles from the bottom tier of the back-bar liquor cabinet's bottle rack into its drawer, then close the drawer.",
+ "call_limit": 200,
+ "scene": "scenes/scene35/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

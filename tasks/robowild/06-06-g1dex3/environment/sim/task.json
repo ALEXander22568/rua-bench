@@ -1,0 +1,13 @@
+{
+ "task_id": "06-06",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Transfer the sausages from the plate onto the roller grill, then switch it on.",
+ "call_limit": 200,
+ "scene": "scenes/scene06/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

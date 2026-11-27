@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the bottled waters from the counter and place them in the freezer to freeze. Close the freezer door after placing the bottles.",
+ "max_steps": 3900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FreezeBottledWaters",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

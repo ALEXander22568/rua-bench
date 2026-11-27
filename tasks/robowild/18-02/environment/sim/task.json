@@ -1,0 +1,13 @@
+{
+ "task_id": "18-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the barbecue tongs to flip the steak on the grill.",
+ "call_limit": 100,
+ "scene": "scenes/scene18/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

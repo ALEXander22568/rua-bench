@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the bottle and the shaker from the cabinet and place them next to the mixing bowl on the counter. Then add garlic from the fridge to the mixing bowl.",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "GatherMarinadeIngredients",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

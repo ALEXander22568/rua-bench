@@ -1,0 +1,14 @@
+{
+ "instruction": "Place one cooked food and one vegetable from the large plate to each tupperware container.",
+ "max_steps": 1950,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PortionInTupperware",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

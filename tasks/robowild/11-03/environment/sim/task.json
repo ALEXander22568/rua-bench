@@ -1,0 +1,13 @@
+{
+ "task_id": "11-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put all the scattered toys into the toy box, then push the box into the cabinet.",
+ "call_limit": 100,
+ "scene": "scenes/scene11/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

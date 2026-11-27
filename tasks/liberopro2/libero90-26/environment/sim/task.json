@@ -1,0 +1,13 @@
+{
+ "suite": "libero_90",
+ "task_id": 26,
+ "instruction": "put the wine bottle in the bottom drawer of the cabinet",
+ "max_steps": 400,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "bddl": "/opt/lp2src/libero90/libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet.bddl"
+}

@@ -1,0 +1,27 @@
+{
+ "instruction": "move the stack of three disks from the rod it is on to the rod at the other end of the stand, one disk at a time, never putting a disk on a smaller one",
+ "max_steps": 14,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "towers-of-hanoi",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "disk",
+ "fixed_label": "stand"
+}

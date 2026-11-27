@@ -1,0 +1,13 @@
+{
+ "task_id": "09-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the Petri dish with green colonies on the mobile lab cart, place it on the microscope stage, and switch the microscope to the 100x objective.",
+ "call_limit": 100,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

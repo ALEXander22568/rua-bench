@@ -1,0 +1,14 @@
+{
+ "env": "TraceShapeHard-VLA-v0",
+ "instruction": "Watch the red cube trace a shape on the table. When the lamp turns green, pick up the green cube and trace exactly the same shape.",
+ "max_steps": 350,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Procedural",
+ "horizon": "Medium"
+}

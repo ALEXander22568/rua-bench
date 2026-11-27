@@ -1,0 +1,13 @@
+{
+ "task_id": "26-02",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "From the red toolbox on the table, take the screwdriver and the wrench, and place both of them on the workbench to the left of the bench vise.",
+ "call_limit": 100,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

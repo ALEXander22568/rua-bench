@@ -1,0 +1,13 @@
+{
+ "task_id": "15-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take all the tape rolls from the plastic box on the shelf and hang them on the long silver hooks on the pegboard.",
+ "call_limit": 200,
+ "scene": "scenes/scene15/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

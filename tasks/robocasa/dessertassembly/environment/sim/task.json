@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the bowl with donut and the cupcake onto the tray.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DessertAssembly",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

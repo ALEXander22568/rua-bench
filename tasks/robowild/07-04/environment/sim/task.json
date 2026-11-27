@@ -1,0 +1,13 @@
+{
+ "task_id": "07-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Find the five plates around the house and place them inside the kitchen sink.",
+ "call_limit": 200,
+ "scene": "scenes/scene07/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

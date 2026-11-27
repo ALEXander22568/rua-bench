@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the kettle from the cabinet and place it on a stove burner. Then pick the pot from the counter and place it on another stove burner. Finally, turn both burners on.",
+ "max_steps": 4200,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "HeatMultipleWater",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

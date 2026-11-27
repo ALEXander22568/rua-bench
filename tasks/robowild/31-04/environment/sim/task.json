@@ -1,0 +1,13 @@
+{
+ "task_id": "31-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Help me retrieve the gray storage box from the top shelf by unfolding the ladder and placing it directly below the box.",
+ "call_limit": 100,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

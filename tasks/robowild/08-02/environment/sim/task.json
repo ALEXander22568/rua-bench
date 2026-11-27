@@ -1,0 +1,13 @@
+{
+ "task_id": "08-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Clear everything on the drying rack into the laundry basket, then fold that wing down.",
+ "call_limit": 200,
+ "scene": "scenes/scene08/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

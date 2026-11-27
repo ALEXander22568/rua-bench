@@ -1,0 +1,13 @@
+{
+ "task_id": "13-02",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Insert all four diffuser reeds into the reed diffuser bottle.",
+ "call_limit": 100,
+ "scene": "scenes/scene13/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

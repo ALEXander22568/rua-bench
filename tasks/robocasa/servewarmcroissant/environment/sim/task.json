@@ -1,0 +1,14 @@
+{
+ "instruction": "Take out the warm croissant from the toaster oven and place it on the plate.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ServeWarmCroissant",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

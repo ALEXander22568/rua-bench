@@ -1,0 +1,28 @@
+{
+ "instruction": "Sweep all [image prompt_swept_obj] into [image prompt_bounds] without touching [image prompt_constraint].\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 14,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "sweep_without_touching",
+ "partition": "novel_task_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "start_x",
+  "start_y",
+  "end_x",
+  "end_y"
+ ],
+ "prompt_text": "Sweep all {swept_obj} into {bounds} without touching {constraint}.",
+ "prompt_cameras": [
+  "prompt_bounds",
+  "prompt_constraint",
+  "prompt_swept_obj"
+ ]
+}

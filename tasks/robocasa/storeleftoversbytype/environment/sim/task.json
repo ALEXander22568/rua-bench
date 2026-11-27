@@ -1,0 +1,14 @@
+{
+ "instruction": "Transport the steak and sweet potato to the fridge. Place the steak on the rack containing meat and place the sweet potato on the rack containing the vegetable, ensuring meats and vegetables are on different racks.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "StoreLeftoversByType",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

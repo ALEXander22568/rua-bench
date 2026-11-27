@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet, pick the kettle from the cabinet, and place it in the sink.",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FillKettle",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

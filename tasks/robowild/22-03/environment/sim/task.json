@@ -1,0 +1,13 @@
+{
+ "task_id": "22-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the two golden wine bottles from the wine rack and place both standing upright directly on the dining table.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

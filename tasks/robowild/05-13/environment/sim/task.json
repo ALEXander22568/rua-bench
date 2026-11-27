@@ -1,0 +1,13 @@
+{
+ "task_id": "05-13",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Set up a new game of tic-tac-toe on the table, with the O and X pieces grouped beside opposite sides of the board.",
+ "call_limit": 200,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

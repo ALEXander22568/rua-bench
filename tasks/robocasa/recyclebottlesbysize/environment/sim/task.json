@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the large bottle from the dining counter next to the other large bottle outside the sink, and place the small bottle from the dining counter next to the other small bottle inside the sink.",
+ "max_steps": 3750,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RecycleBottlesBySize",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

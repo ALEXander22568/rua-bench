@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the fork and place it on the left side of the plate. Then take the spoon and place it on the right side of the plate. Make sure they're directly next to the plate.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AlignSilverware",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

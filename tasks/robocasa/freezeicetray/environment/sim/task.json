@@ -1,0 +1,14 @@
+{
+ "instruction": "The ice cube tray has been filled with water. Take the tray and place it in the freezer to make ice. Close the freezer door after placing the tray.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FreezeIceTray",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

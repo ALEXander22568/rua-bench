@@ -1,0 +1,14 @@
+{
+ "env": "ShellGameTouch-VLA-v0",
+ "instruction": "Observe which cup hides the ball, wait, then touch that cup.",
+ "max_steps": 30,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": true,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Spatial",
+ "horizon": "Short"
+}

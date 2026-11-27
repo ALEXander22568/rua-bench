@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the pastries on the plates.",
+ "max_steps": 1050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PastryDisplay",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the shaker from the cabinet and place it next the steak on a plate on the dining table.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SeasoningSteak",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "34-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Switch the keyboard currently in use with the one in the cabinet on the right.",
+ "call_limit": 200,
+ "scene": "scenes/scene34/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

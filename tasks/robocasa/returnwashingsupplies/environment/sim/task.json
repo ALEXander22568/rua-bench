@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the sponge and bar soap from the sink, and place them back in the cabinet, and close the cabinet doors.",
+ "max_steps": 5100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ReturnWashingSupplies",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

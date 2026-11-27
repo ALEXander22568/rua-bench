@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the ketchup and condiment bottle from the counter to the top shelf of the fridge. If the existing items in the fridge are on the top shelf, move them to other shelves.",
+ "max_steps": 3000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "LoadCondimentsInFridge",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

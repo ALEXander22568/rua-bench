@@ -1,0 +1,14 @@
+{
+ "env": "BatteriesCheckerHard-3-VLA-v0",
+ "instruction": "Find all working batteries by inserting each one into the socket, observing the lamp result, returning it from the socket to its initial slot, and then pressing the button to confirm.",
+ "max_steps": 1080,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Checklist",
+ "horizon": "Long"
+}

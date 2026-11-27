@@ -1,0 +1,14 @@
+{
+ "instruction": "Wait until the marinara sauce is simmered to a deep red color and then turn off the stove.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "TurnOffSimmeredSauceHeat",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

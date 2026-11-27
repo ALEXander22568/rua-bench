@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the cutting board and knife to the sink. Then move spray from the shelves to the counter.",
+ "max_steps": 4800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CleanBoard",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

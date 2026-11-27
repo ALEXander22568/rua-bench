@@ -1,0 +1,13 @@
+{
+ "task_id": "04-09",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Unlock the wall-mounted safe with the code 10-25-5, then pull its door open at least 60 degrees. Viewed from the front, turn the dial clockwise for at least three full turns and stop at 10; turn counterclockwise past 10 once and stop at 25 on the second pass; then turn clockwise directly to 5. Pause briefly at each number to register it, and wait for the bolts to retract before pulling the door open.",
+ "call_limit": 200,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

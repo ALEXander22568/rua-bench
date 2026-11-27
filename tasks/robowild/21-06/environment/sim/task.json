@@ -1,0 +1,13 @@
+{
+ "task_id": "21-06",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Park the yellow toy car in the parking area, and neatly line up the remaining cars in front of the entrance to the toy park.",
+ "call_limit": 100,
+ "scene": "scenes/scene21/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "05-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Match each shape block to the corresponding opening and place all the blocks into the shape sorter without opening the shape sorter's sliding lid.",
+ "call_limit": 200,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "31-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Hang the mop and broom on the lower prongs of the two leftmost wall hooks.",
+ "call_limit": 100,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the frozen meat and place it in the pot on a burner. Then turn the burner on.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "QuickThaw",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

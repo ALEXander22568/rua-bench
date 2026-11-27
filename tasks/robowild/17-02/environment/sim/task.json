@@ -1,0 +1,13 @@
+{
+ "task_id": "17-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the single-wheel wheelbarrow from the storage room down the ramp into the reception room. Park it upright in the clear floor area, leaving the entrance and passage unobstructed.",
+ "call_limit": 200,
+ "scene": "scenes/scene17/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

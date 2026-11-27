@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the pan from the cabinet and place it on the stove. Then turn on the stove burner for the pan.",
+ "max_steps": 3150,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "SetupFrying",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

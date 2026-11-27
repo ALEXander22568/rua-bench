@@ -1,0 +1,13 @@
+{
+ "task_id": "28-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Untangle the cat teasers completely.",
+ "call_limit": 100,
+ "scene": "scenes/scene28/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

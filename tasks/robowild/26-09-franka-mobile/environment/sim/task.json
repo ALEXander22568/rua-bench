@@ -1,0 +1,13 @@
+{
+ "task_id": "26-09",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Pick up the pipe wrench on the left side of the workbench and hang it on the hook on the right panel of the workbench.",
+ "call_limit": 100,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

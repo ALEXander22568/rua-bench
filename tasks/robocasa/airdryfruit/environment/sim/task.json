@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the orange, mango from the sink and place them on the cutting board to airdry. Then turn off the sink faucet.",
+ "max_steps": 2850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AirDryFruit",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

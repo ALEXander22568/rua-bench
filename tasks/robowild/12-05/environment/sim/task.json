@@ -1,0 +1,13 @@
+{
+ "task_id": "12-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Set out the open COLD BREW coffee-bean canister upright on the back counter, taking it from the cabinet below while leaving its lid inside and closing the cabinet afterward.",
+ "call_limit": 100,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the toaster oven door. Place the hotdog bun on the bottom rack in the toaster oven and place the chicken drumstick on the top rack.",
+ "max_steps": 3900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ToastOnCorrectRack",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

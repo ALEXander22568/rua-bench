@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet and setup a tea strainer by placing it in the bowl upright.",
+ "max_steps": 2250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "StrainerSetup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

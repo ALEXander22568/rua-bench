@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the spatula from the plate and lightly press it against the chicken for a few seconds, then release.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PressChicken",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

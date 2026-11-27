@@ -1,0 +1,13 @@
+{
+ "task_id": "08-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Sweep the red clothespin on the floor into the laundry basket with the broom and dustpan, then put them back where they were.",
+ "call_limit": 200,
+ "scene": "scenes/scene08/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

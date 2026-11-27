@@ -1,0 +1,13 @@
+{
+ "task_id": "38-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Bring the three-tier medical case from the monitoring room to the clinician desk in the treatment room. Unfold the case and take the bandage out.",
+ "call_limit": 200,
+ "scene": "scenes/scene38/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

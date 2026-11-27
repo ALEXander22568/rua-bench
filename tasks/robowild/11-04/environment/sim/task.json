@@ -1,0 +1,13 @@
+{
+ "task_id": "11-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Refill the food dispenser from the open dog-food box, then dispense five pellets into the large dog-food bowl.",
+ "call_limit": 200,
+ "scene": "scenes/scene11/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

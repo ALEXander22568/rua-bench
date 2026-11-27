@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the cup inside the bowl on the dining table and move the bowl to any counter.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "BowlAndCup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

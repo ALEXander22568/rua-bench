@@ -1,0 +1,14 @@
+{
+ "env": "RememberColor5-Long-VLA-v0",
+ "instruction": "Observe the cube's color, wait, then touch the cube of the same color.",
+ "max_steps": 600,
+ "control_freq": 20,
+ "image_size": 256,
+ "noop_phase": false,
+ "cameras": {
+  "front": "base_camera",
+  "wrist": "hand_camera"
+ },
+ "memory_type": "Object",
+ "horizon": "Medium"
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "09-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Select a chloride reagent that introduces no acid-derived anion, and add 6 to 10 granules to the beaker without spilling any.",
+ "call_limit": 200,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the cans from the counter and place them in their designated side in the cabinet.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "RestockPantry",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

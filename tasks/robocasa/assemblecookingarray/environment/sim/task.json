@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the fish onto the pan on the stove. Then move the oil/vinegar bottle and potato from the cabinet to the counter where the plate is.",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AssembleCookingArray",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

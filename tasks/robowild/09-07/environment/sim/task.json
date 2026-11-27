@@ -1,0 +1,13 @@
+{
+ "task_id": "09-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Insert the test-tube stopper on the table back into its corresponding test tube and seat it firmly.",
+ "call_limit": 200,
+ "scene": "scenes/scene09/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

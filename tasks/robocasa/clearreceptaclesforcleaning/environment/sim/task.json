@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the colander and jug and place them in the sink. Then turn on the water.",
+ "max_steps": 3900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ClearReceptaclesForCleaning",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "07-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take both pairs of men's shoes from the master bedroom and place all four shoes on the lowest shelf of the laundry-room storage rack.",
+ "call_limit": 200,
+ "scene": "scenes/scene07/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

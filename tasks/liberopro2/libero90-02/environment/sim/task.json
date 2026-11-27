@@ -1,0 +1,13 @@
+{
+ "suite": "libero_90",
+ "task_id": 2,
+ "instruction": "put the black bowl in the top drawer of the cabinet",
+ "max_steps": 400,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "bddl": "/opt/lp2src/libero90/libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet.bddl"
+}

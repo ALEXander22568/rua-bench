@@ -1,0 +1,14 @@
+{
+ "instruction": "Place the beer and liquor on the top shelf of the fridge to keep them out of children's reach, and place the cucumber on lower shelves for easy access.",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CreateChildFriendlyFridge",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

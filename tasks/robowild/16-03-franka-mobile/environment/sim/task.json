@@ -1,0 +1,13 @@
+{
+ "task_id": "16-03",
+ "robot_type": "franka_mobile",
+ "control_mode": "joint_position",
+ "instruction": "Put the glasses from the meeting table and the mug from the employee desk in the pantry sink.",
+ "call_limit": 200,
+ "scene": "scenes/scene16/scene_split.yaml",
+ "cameras": [
+  "left_cam",
+  "right_cam",
+  "wrist_cam"
+ ]
+}

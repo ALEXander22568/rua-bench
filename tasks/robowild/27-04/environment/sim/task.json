@@ -1,0 +1,13 @@
+{
+ "task_id": "27-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the card on the table into the wallet.",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

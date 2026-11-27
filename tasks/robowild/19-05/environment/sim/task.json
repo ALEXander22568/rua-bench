@@ -1,0 +1,13 @@
+{
+ "task_id": "19-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put all the jewelry inside the wooden jewelry box, close the lid, and return the box to its original position and orientation on the wall shelf.",
+ "call_limit": 200,
+ "scene": "scenes/scene19/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

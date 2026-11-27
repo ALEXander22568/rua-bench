@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the left drawer and place the larger measuring cup on the counter.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ChooseMeasuringCup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

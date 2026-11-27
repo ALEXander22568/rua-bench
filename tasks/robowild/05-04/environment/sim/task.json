@@ -1,0 +1,13 @@
+{
+ "task_id": "05-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the toy balance scale to compare the blue bridge block and the red cylindrical block, and stack the heavier one on top of another",
+ "call_limit": 100,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

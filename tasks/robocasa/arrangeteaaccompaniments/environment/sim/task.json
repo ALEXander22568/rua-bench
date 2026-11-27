@@ -1,0 +1,14 @@
+{
+ "instruction": "Take out the milk from the fridge and place it on the tray on the counter. Then take the sugar cube near the tray and place it in the tray.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ArrangeTeaAccompaniments",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

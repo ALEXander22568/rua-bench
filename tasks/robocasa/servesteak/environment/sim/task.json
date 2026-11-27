@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the pan with the steak in it and place it on the dining table. Then place the steak on the plate.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ServeSteak",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

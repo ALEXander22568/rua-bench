@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet directly in front. Then move the beer and the cup to the dining counter with the jar on it.",
+ "max_steps": 4650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AlcoholServingPrep",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

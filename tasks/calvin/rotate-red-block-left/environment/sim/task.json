@@ -1,0 +1,23 @@
+{
+ "instruction": "take the red block and rotate it to the left",
+ "subtask": "rotate_red_block_left",
+ "max_steps": 360,
+ "control_freq": 30,
+ "image_size": [
+  256,
+  256
+ ],
+ "cameras": {
+  "static": "static",
+  "gripper": "gripper"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "droll",
+  "dpitch",
+  "dyaw",
+  "gripper"
+ ]
+}

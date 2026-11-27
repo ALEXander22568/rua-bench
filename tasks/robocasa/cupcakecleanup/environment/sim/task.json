@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the fresh-baked cupcake off the tray onto the counter, and place the bowl used for mixing into the sink.",
+ "max_steps": 1050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CupcakeCleanup",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

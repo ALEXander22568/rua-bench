@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the objects in the sink and place them on the counter to clear sink space for washing produce.",
+ "max_steps": 1800,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ClearSinkSpace",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

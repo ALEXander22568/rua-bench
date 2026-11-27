@@ -1,0 +1,14 @@
+{
+ "instruction": "Push down the lever of the toaster to turn it on.",
+ "max_steps": 300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "TurnOnToaster",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

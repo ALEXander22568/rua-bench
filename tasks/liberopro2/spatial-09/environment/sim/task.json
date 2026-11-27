@@ -1,0 +1,12 @@
+{
+ "suite": "libero_spatial",
+ "task_id": 9,
+ "instruction": "pick the akita black bowl on the wooden cabinet and place it on the plate",
+ "max_steps": 220,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

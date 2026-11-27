@@ -1,0 +1,13 @@
+{
+ "task_id": "30-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the laptop table away on the coffee table's lower shelf.",
+ "call_limit": 200,
+ "scene": "scenes/scene30/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "26-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move only the nuts from the wooden cabinet on the right to the workbench. Leave all bolts inside.",
+ "call_limit": 200,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

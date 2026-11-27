@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the pears from the sink and place them in one bowl. Place the garlic in the other bowl. Then turn off the sink faucet.",
+ "max_steps": 3000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AfterwashSorting",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

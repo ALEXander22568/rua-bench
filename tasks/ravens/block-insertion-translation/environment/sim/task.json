@@ -1,0 +1,27 @@
+{
+ "instruction": "insert the red L-shaped block into the L-shaped fixture",
+ "max_steps": 3,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "block-insertion-translation",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "block",
+ "fixed_label": "fixture"
+}

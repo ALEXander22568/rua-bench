@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet and move the ladle to the pot. Then close the cabinet.",
+ "max_steps": 3450,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepareSoupServing",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

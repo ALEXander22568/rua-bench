@@ -1,0 +1,14 @@
+{
+ "instruction": "Create a steak meal by picking up the steak and asparagus from the tray and placing them on the plate. Leave the skewers on the tray.",
+ "max_steps": 1050,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlateSteakMeal",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

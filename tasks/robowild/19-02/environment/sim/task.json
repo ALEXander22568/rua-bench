@@ -1,0 +1,13 @@
+{
+ "task_id": "19-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Stand the tipped-over cotton swab container upright, then put all the spilled cotton swabs back inside.",
+ "call_limit": 200,
+ "scene": "scenes/scene19/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

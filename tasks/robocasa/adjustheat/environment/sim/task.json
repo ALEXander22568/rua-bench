@@ -1,0 +1,14 @@
+{
+ "instruction": "Put the broccoli and lemon in the pan. Then turn on the front center burner and set the heat to medium.",
+ "max_steps": 2250,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AdjustHeat",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "instruction": "assemble the stand by inserting the hook piece into its base, then hang the wrench on the hook",
+ "max_steps": 1000,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ToolHang",
+ "objects": [],
+ "cameras": {
+  "front": "agentview",
+  "side": "sideview",
+  "wrist": "robot0_eye_in_hand"
+ },
+ "env_kwargs": {
+  "robots": "Panda"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "rx",
+  "ry",
+  "rz",
+  "grip"
+ ],
+ "readings": {
+  "eef_pos": "robot0_eef_pos",
+  "eef_quat": "robot0_eef_quat",
+  "gripper_qpos": "robot0_gripper_qpos"
+ },
+ "arm_names": [
+  "arm"
+ ]
+}

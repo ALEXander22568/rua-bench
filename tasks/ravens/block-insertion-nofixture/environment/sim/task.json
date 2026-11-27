@@ -1,0 +1,27 @@
+{
+ "instruction": "move the red L-shaped block to its target pose on the table; the target is not marked, so the task can only be met by chance",
+ "max_steps": 3,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "block-insertion-nofixture",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "block",
+ "fixed_label": "fixture"
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the mayonnaise and mustard from the counter and place them in the cabinet.",
+ "max_steps": 2100,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CondimentCollection",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

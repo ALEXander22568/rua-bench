@@ -1,0 +1,13 @@
+{
+ "task_id": "19-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Swap the positions of the wooden and silver jewelry stands, then hang all the bracelet on the wooden stand and put the rings in the storage slot separately according to their material.",
+ "call_limit": 200,
+ "scene": "scenes/scene19/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

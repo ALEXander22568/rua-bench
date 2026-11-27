@@ -1,0 +1,14 @@
+{
+ "instruction": "Move the pot and pan from the stove into the sink.",
+ "max_steps": 2850,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "TransportCookware",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "instruction": "lay the rope straight along the open side of the three-sided green square, so that it joins the two free ends of the square",
+ "max_steps": 20,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "manipulating-rope",
+ "cameras": {
+  "front": "front",
+  "left": "left",
+  "right": "right",
+  "top": "top"
+ },
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "pick_z",
+  "place_x",
+  "place_y",
+  "place_z",
+  "place_yaw"
+ ],
+ "rigid_label": "rope bead",
+ "fixed_label": "square"
+}

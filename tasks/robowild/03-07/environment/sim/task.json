@@ -1,0 +1,13 @@
+{
+ "task_id": "03-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place the three documents scattered on the cabinet, numbered 1, 2, and 3, onto the first, second, and third tiers of the file organizer, respectively.",
+ "call_limit": 100,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

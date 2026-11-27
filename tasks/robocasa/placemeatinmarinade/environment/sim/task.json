@@ -1,0 +1,14 @@
+{
+ "instruction": "Retrieve the steak from the fridge and place it on the saucepan with marinade on the stove. ",
+ "max_steps": 3300,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceMeatInMarinade",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "38-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Bring the instrument tray together with the forceps, scoopula and weighing boat inside it from the laboratory to the treatment room. Place the loaded tray on the clinician desk beside the examination bed.",
+ "call_limit": 200,
+ "scene": "scenes/scene38/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

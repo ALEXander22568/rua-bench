@@ -1,0 +1,13 @@
+{
+ "task_id": "29-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Group plates of the same type together on the platestand.",
+ "call_limit": 200,
+ "scene": "scenes/scene29/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

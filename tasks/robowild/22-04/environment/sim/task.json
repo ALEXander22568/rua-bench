@@ -1,0 +1,13 @@
+{
+ "task_id": "22-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Unfold the folded chair by the wall and place it beside the dining table, facing the table.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

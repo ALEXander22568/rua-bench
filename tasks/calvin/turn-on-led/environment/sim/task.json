@@ -1,0 +1,23 @@
+{
+ "instruction": "press the button to turn on the led light",
+ "subtask": "turn_on_led",
+ "max_steps": 360,
+ "control_freq": 30,
+ "image_size": [
+  256,
+  256
+ ],
+ "cameras": {
+  "static": "static",
+  "gripper": "gripper"
+ },
+ "action_names": [
+  "dx",
+  "dy",
+  "dz",
+  "droll",
+  "dpitch",
+  "dyaw",
+  "gripper"
+ ]
+}

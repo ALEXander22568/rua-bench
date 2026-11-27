@@ -1,0 +1,14 @@
+{
+ "instruction": "Dump the squash and onion from the bowl so the bowl can be washed. Place the bowl in the sink after clearing the leftovers.",
+ "max_steps": 900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "DumpLeftovers",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "20-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Dwight is promoted. Help him pack his stuff from his table and drawers into the wooden box. Only the telephone, computer, keyboard, mouse, folder should be left untouched.",
+ "call_limit": 200,
+ "scene": "scenes/scene20/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

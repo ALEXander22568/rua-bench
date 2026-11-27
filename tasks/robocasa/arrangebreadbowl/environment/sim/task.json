@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the heated bread from the toaster oven and place it in the bowl. Then move the bread bowl to the dining counter.",
+ "max_steps": 1350,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "ArrangeBreadBowl",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

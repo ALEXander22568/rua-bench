@@ -1,0 +1,14 @@
+{
+ "instruction": "The kettle is done boiling. Turn off the stove, then wait for 150 timesteps before moving the kettle to the dining table.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "CoolKettle",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Put the colander in the sink, put the orange, pear in the colander, and turn on the sink faucet and pour water over the colander.",
+ "max_steps": 3150,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "WashFruitColander",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

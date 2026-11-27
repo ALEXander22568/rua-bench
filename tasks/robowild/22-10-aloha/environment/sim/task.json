@@ -1,0 +1,13 @@
+{
+ "task_id": "22-10",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Put the cake dome on the cake stand.",
+ "call_limit": 100,
+ "scene": "scenes/scene22/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

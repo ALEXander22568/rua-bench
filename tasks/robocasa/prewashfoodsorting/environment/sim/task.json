@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the mushrooms from the cabinet and place them in one bowl. Pick the bell pepper from the sink and place it in the other bowl.",
+ "max_steps": 3600,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrewashFoodSorting",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

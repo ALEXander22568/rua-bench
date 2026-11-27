@@ -1,0 +1,27 @@
+{
+ "instruction": "Put all objects with the same profile as [image prompt_base_obj] into it.\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 4,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "same_shape",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "Put all objects with the same profile as {base_obj} into it.",
+ "prompt_cameras": [
+  "prompt_base_obj"
+ ]
+}

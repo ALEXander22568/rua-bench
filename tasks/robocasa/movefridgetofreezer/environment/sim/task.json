@@ -1,0 +1,14 @@
+{
+ "instruction": "There's a steak in the fridge that needs to be moved to the freezer for freezing. Pick up the steak from the fridge, place it on any shelf in the freezer, and close the fridge and freezer doors when done.",
+ "max_steps": 1650,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MoveFridgeToFreezer",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

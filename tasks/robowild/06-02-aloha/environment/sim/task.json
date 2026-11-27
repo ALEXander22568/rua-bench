@@ -1,0 +1,13 @@
+{
+ "task_id": "06-02",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Move the inner trash bin through the staff entrance and put it inside the trash cabinet.",
+ "call_limit": 200,
+ "scene": "scenes/scene06/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

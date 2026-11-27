@@ -1,0 +1,13 @@
+{
+ "task_id": "27-06",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Place the bookmark between the notebook's pages with its end protruding from the top edge, then close the notebook",
+ "call_limit": 100,
+ "scene": "scenes/scene27/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "instruction": "Turn on the sink faucet and place the jug under the water for a few seconds to fill it up.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "FillBlenderJug",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

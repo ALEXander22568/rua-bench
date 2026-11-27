@@ -1,0 +1,14 @@
+{
+ "instruction": "Take the two sugar cubes and place them on the plate with the cake.",
+ "max_steps": 900,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AddSugarCubes",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

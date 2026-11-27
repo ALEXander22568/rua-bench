@@ -1,0 +1,13 @@
+{
+ "task_id": "12-02",
+ "robot_type": "G1Dex3",
+ "control_mode": "bfm",
+ "instruction": "Remove the top two purple coffee capsules from the capsule rack and place them on the preparation tray at the front counter.",
+ "call_limit": 100,
+ "scene": "scenes/scene12/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

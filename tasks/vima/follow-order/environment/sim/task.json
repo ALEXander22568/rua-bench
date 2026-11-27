@@ -1,0 +1,29 @@
+{
+ "instruction": "Stack objects in this order [image prompt_frame_0] [image prompt_frame_1] [image prompt_frame_2].\n\nEach [image prompt_NAME] in this instruction is a picture, not words: it is camera prompt_NAME (top view above, front view below). Those pictures are fixed; the other cameras show the scene now.",
+ "max_steps": 4,
+ "control_freq": null,
+ "image_size": [
+  480,
+  640
+ ],
+ "env": "follow_order",
+ "partition": "placement_generalization",
+ "cameras": {
+  "front": "front",
+  "top": "top"
+ },
+ "hide_arm": true,
+ "action_names": [
+  "pick_x",
+  "pick_y",
+  "place_x",
+  "place_y",
+  "place_yaw"
+ ],
+ "prompt_text": "Stack objects in this order {frame_0} {frame_1} {frame_2}.",
+ "prompt_cameras": [
+  "prompt_frame_0",
+  "prompt_frame_1",
+  "prompt_frame_2"
+ ]
+}

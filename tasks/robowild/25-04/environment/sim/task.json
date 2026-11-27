@@ -1,0 +1,13 @@
+{
+ "task_id": "25-04",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move both Amazon cardboard boxes from the corner into the meeting room and set them down.",
+ "call_limit": 200,
+ "scene": "scenes/scene25/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

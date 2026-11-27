@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick both bowls and place them on the counter. Then place the sweet potato in one bowl and place the chicken drumstick in the other bowl.",
+ "max_steps": 2550,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceFoodInBowls",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

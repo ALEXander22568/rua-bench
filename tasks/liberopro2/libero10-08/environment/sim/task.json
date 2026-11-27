@@ -1,0 +1,12 @@
+{
+ "suite": "libero_10",
+ "task_id": 8,
+ "instruction": "put both moka pots on the stove",
+ "max_steps": 520,
+ "control_freq": 20,
+ "image_size": 256,
+ "cameras": {
+  "agentview": "agentview",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

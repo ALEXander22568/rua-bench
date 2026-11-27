@@ -1,0 +1,13 @@
+{
+ "task_id": "13-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Replace the empty toilet paper roll so that the empty cardboard tube is in the trash can and the new roll from the washbasin cubby is mounted on the toilet paper holder.",
+ "call_limit": 200,
+ "scene": "scenes/scene13/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

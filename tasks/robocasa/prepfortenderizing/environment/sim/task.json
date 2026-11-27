@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the cabinet, retrieve the rolling pin, and place it next to the meat on the cutting board to prepare for tenderizing.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PrepForTenderizing",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

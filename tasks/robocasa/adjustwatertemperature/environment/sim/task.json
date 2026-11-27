@@ -1,0 +1,14 @@
+{
+ "instruction": "The water running in the sink is cold. Adjust the faucet handle to run the water hot. Make sure to keep the water on.",
+ "max_steps": 450,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "AdjustWaterTemperature",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "26-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Move the screwdriver from the red single-layer toolbox on the bottom shelf to the table.",
+ "call_limit": 100,
+ "scene": "scenes/scene26/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "03-01",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Remove the blank card, insert the four named cards into the holders, and place one holder in front of each seat.",
+ "call_limit": 200,
+ "scene": "scenes/scene03/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

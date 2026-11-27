@@ -1,0 +1,13 @@
+{
+ "task_id": "31-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the snack box off the top shelf of the wooden rack and put it in the dusty white storage box. Make sure both snack boxes stay inside, then put the storage box back roughly where it was.",
+ "call_limit": 100,
+ "scene": "scenes/scene31/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

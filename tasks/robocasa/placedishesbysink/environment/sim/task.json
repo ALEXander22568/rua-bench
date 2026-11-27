@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick the cup and bowl from the counter and place them on the counter next to the sink.",
+ "max_steps": 2400,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "PlaceDishesBySink",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

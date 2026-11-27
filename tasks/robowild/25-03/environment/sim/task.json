@@ -1,0 +1,13 @@
+{
+ "task_id": "25-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Take the four nameplate holders from the storage cabinet in the employee office and place one at each of the four positions in the meeting room.",
+ "call_limit": 200,
+ "scene": "scenes/scene25/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

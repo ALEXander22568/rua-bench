@@ -1,0 +1,13 @@
+{
+ "task_id": "08-05",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the blue-striped T-shirt and all three socks from the floor into the washing machine drum, then close the door.",
+ "call_limit": 200,
+ "scene": "scenes/scene08/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

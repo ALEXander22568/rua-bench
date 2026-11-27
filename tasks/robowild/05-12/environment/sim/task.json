@@ -1,0 +1,13 @@
+{
+ "task_id": "05-12",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place the toy airplane on the forklift pallet, then raise the pallet to its highest position.",
+ "call_limit": 100,
+ "scene": "scenes/scene05/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

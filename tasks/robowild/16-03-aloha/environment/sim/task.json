@@ -1,0 +1,13 @@
+{
+ "task_id": "16-03",
+ "robot_type": "Aloha",
+ "control_mode": "joint_position",
+ "instruction": "Put the glasses from the meeting table and the mug from the employee desk in the pantry sink.",
+ "call_limit": 200,
+ "scene": "scenes/scene16/scene_split.yaml",
+ "cameras": [
+  "mid_cam",
+  "wrist_cam_fl",
+  "wrist_cam_fr"
+ ]
+}

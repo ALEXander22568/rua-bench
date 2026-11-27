@@ -1,0 +1,14 @@
+{
+ "instruction": "Pick up the frozen steak from the freezer, place it on any shelf in the fridge, and close the fridge and freezer doors when done.",
+ "max_steps": 1500,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "MoveFreezerToFridge",
+ "split": "target",
+ "kind": "composite",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

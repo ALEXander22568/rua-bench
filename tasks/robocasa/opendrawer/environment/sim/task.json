@@ -1,0 +1,14 @@
+{
+ "instruction": "Open the left drawer.",
+ "max_steps": 750,
+ "control_freq": 20,
+ "image_size": 256,
+ "env": "OpenDrawer",
+ "split": "target",
+ "kind": "atomic",
+ "cameras": {
+  "left": "robot0_agentview_left",
+  "right": "robot0_agentview_right",
+  "wrist": "robot0_eye_in_hand"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task_id": "13-03",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Place the green shampoo bottle and the body wash bottle labeled IKKARI upright in the middle section of the shelf over the bathtub, and move the rubber duck from the center to the section closest to the outer edge of the bathtub.",
+ "call_limit": 200,
+ "scene": "scenes/scene13/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

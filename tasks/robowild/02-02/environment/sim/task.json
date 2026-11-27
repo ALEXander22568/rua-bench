@@ -1,0 +1,13 @@
+{
+ "task_id": "02-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Put the cooking pot on the stove, cover it with the lid, and turn the gas stove to level 7.",
+ "call_limit": 100,
+ "scene": "scenes/scene02/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

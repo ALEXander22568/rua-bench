@@ -1,0 +1,13 @@
+{
+ "task_id": "04-02",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Insert the six red-handled screwdrivers neatly into the workbench pegboard, with the smaller screwdrivers on the left and the larger screwdrivers on the right.",
+ "call_limit": 200,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

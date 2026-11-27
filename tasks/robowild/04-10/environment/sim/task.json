@@ -1,0 +1,13 @@
+{
+ "task_id": "04-10",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Use the adjustable wrench to fully unscrew and remove the nut from the stud on the base.",
+ "call_limit": 200,
+ "scene": "scenes/scene04/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}

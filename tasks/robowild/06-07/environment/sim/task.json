@@ -1,0 +1,13 @@
+{
+ "task_id": "06-07",
+ "robot_type": "Dexmate",
+ "control_mode": "joint_position",
+ "instruction": "Scan the items in the shopping basket.",
+ "call_limit": 200,
+ "scene": "scenes/scene06/scene_split.yaml",
+ "cameras": [
+  "head_cam",
+  "wrist_cam_left",
+  "wrist_cam_right"
+ ]
+}
