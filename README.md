@@ -69,6 +69,21 @@ robo call OP [KEY=VALUE ...]               other commands listed by `robo info`,
 
 The same calls are available in Python as `from robo import robo`.
 
+## Source
+
+`src/` holds what generates `tasks/`:
+
+- `src/benches/<benchmark>/`: the simulator image (`Dockerfile`), the adapter that runs one task of the benchmark behind the robot interface (`episode.py`), the script that lists the benchmark's tasks (`catalog.py`, writes `tasks.jsonl`) and the upstream `LICENSE`.
+- `src/sim/`: the robot server that all benchmarks share. It serves the robot interface over HTTP and turns each motion command into the benchmark's own control steps.
+- `src/agent/robo/`: the `robo` client.
+- `src/harbor/`: the exporter. RoboWild's simulator image is in `src/harbor/public/`.
+
+To rebuild every task after a change:
+
+```bash
+python3 src/harbor/export.py .
+```
+
 ## Licenses
 
-The task packaging and the robot server are under the Apache License 2.0 (`LICENSE`). Each task's `environment/sim/LICENSE` is the license of the upstream benchmark. Its code and assets are downloaded at build time from the upstream sources, at the versions pinned in `environment/sim/Dockerfile`. Building an Isaac Sim image accepts the NVIDIA Omniverse License.
+The code in `src/` and the task packaging are under the Apache License 2.0 (`LICENSE`). Each task's `environment/sim/LICENSE` is the license of the upstream benchmark. Its code and assets are downloaded at build time from the upstream sources, at the versions pinned in `environment/sim/Dockerfile`. Building an Isaac Sim image accepts the NVIDIA Omniverse License.

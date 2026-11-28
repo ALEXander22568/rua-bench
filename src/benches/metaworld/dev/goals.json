@@ -1,0 +1,952 @@
+{
+ "assembly-v3": {
+  "goal": [
+   0.036,
+   0.812,
+   0.1
+  ],
+  "obj": [
+   0.13,
+   0.6,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "basketball-v3": {
+  "goal": [
+   0.036,
+   0.798,
+   0.25
+  ],
+  "obj": [
+   -0.079,
+   0.635,
+   0.03
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "bin-picking-v3": {
+  "goal": [
+   0.12,
+   0.7,
+   0.0
+  ],
+  "obj": [
+   -0.191,
+   0.685,
+   0.03
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "box-close-v3": {
+  "goal": [
+   0.048,
+   0.796,
+   0.133
+  ],
+  "obj": [
+   -0.021,
+   0.527,
+   0.095
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "button-press-topdown-v3": {
+  "goal": [
+   -0.083,
+   0.855,
+   0.215
+  ],
+  "obj": [
+   -0.083,
+   0.855,
+   0.308
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "button-press-topdown-wall-v3": {
+  "goal": [
+   -0.083,
+   0.855,
+   0.215
+  ],
+  "obj": [
+   -0.083,
+   0.855,
+   0.308
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "button-press-v3": {
+  "goal": [
+   -0.083,
+   0.778,
+   0.115
+  ],
+  "obj": [
+   -0.083,
+   0.685,
+   0.115
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "button-press-wall-v3": {
+  "goal": [
+   -0.042,
+   0.778,
+   0.115
+  ],
+  "obj": [
+   -0.042,
+   0.685,
+   0.115
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "coffee-button-v3": {
+  "goal": [
+   -0.083,
+   0.665,
+   0.3
+  ],
+  "obj": [
+   -0.083,
+   0.635,
+   0.3
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "coffee-pull-v3": {
+  "goal": [
+   -0.087,
+   0.578,
+   -0.001
+  ],
+  "obj": [
+   0.016,
+   0.72,
+   -0.001
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "coffee-push-v3": {
+  "goal": [
+   0.045,
+   0.739,
+   0.001
+  ],
+  "obj": [
+   -0.053,
+   0.612,
+   0.0
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "dial-turn-v3": {
+  "goal": [
+   -0.083,
+   0.785,
+   0.03
+  ],
+  "obj": [
+   -0.083,
+   0.705,
+   0.0
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "disassemble-v3": {
+  "goal": [
+   0.032,
+   0.742,
+   0.175
+  ],
+  "obj": [
+   0.162,
+   0.742,
+   0.025
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "door-close-v3": {
+  "goal": [
+   0.208,
+   0.705,
+   0.15
+  ],
+  "obj": [
+   -0.284,
+   0.429,
+   0.15
+  ],
+  "hand": [
+   -0.499,
+   0.604,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "door-lock-v3": {
+  "goal": [
+   -0.083,
+   0.67,
+   0.111
+  ],
+  "obj": [
+   0.007,
+   0.67,
+   0.221
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "door-open-v3": {
+  "goal": [
+   -0.292,
+   0.455,
+   0.15
+  ],
+  "obj": [
+   0.199,
+   0.698,
+   0.15
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "door-unlock-v3": {
+  "goal": [
+   0.017,
+   0.67,
+   0.211
+  ],
+  "obj": [
+   -0.093,
+   0.67,
+   0.121
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "drawer-close-v3": {
+  "goal": [
+   -0.083,
+   0.74,
+   0.09
+  ],
+  "obj": [
+   -0.083,
+   0.58,
+   0.14
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "drawer-open-v3": {
+  "goal": [
+   -0.083,
+   0.54,
+   0.09
+  ],
+  "obj": [
+   -0.083,
+   0.73,
+   0.09
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "faucet-close-v3": {
+  "goal": [
+   -0.258,
+   0.828,
+   0.125
+  ],
+  "obj": [
+   -0.068,
+   0.653,
+   0.114
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "faucet-open-v3": {
+  "goal": [
+   0.133,
+   0.828,
+   0.125
+  ],
+  "obj": [
+   -0.057,
+   0.653,
+   0.114
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "hammer-v3": {
+  "goal": [
+   0.24,
+   0.74,
+   0.11
+  ],
+  "obj": [
+   -0.083,
+   0.455,
+   0.0
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "hand-insert-v3": {
+  "goal": [
+   -0.009,
+   0.876,
+   -0.02
+  ],
+  "obj": [
+   0.084,
+   0.604,
+   0.05
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "handle-press-side-v3": {
+  "goal": [
+   -0.126,
+   0.705,
+   0.075
+  ],
+  "obj": [
+   -0.126,
+   0.705,
+   0.171
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "handle-press-v3": {
+  "goal": [
+   -0.083,
+   0.639,
+   0.075
+  ],
+  "obj": [
+   -0.083,
+   0.639,
+   0.171
+  ],
+  "hand": [
+   0.002,
+   0.606,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "handle-pull-side-v3": {
+  "goal": [
+   -0.126,
+   0.705,
+   0.172
+  ],
+  "obj": [
+   -0.172,
+   0.705,
+   0.05
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "handle-pull-v3": {
+  "goal": [
+   -0.083,
+   0.639,
+   0.172
+  ],
+  "obj": [
+   -0.033,
+   0.639,
+   0.064
+  ],
+  "hand": [
+   0.002,
+   0.606,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "lever-pull-v3": {
+  "goal": [
+   0.037,
+   0.755,
+   0.45
+  ],
+  "obj": [
+   0.037,
+   0.555,
+   0.25
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "peg-insert-side-v3": {
+  "goal": [
+   -0.252,
+   0.587,
+   0.13
+  ],
+  "obj": [
+   0.051,
+   0.57,
+   0.03
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "peg-unplug-side-v3": {
+  "goal": [
+   -0.048,
+   0.71,
+   0.131
+  ],
+  "obj": [
+   -0.158,
+   0.71,
+   0.131
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "pick-out-of-hole-v3": {
+  "goal": [
+   0.036,
+   0.562,
+   0.257
+  ],
+  "obj": [
+   0.0,
+   0.75,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "pick-place-v3": {
+  "goal": [
+   0.085,
+   0.883,
+   0.292
+  ],
+  "obj": [
+   0.001,
+   0.692,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "pick-place-wall-v3": {
+  "goal": [
+   0.018,
+   0.881,
+   0.228
+  ],
+  "obj": [
+   -0.04,
+   0.617,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "plate-slide-back-side-v3": {
+  "goal": [
+   0.086,
+   0.6,
+   0.015
+  ],
+  "obj": [
+   -0.15,
+   0.6,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "plate-slide-back-v3": {
+  "goal": [
+   0.036,
+   0.6,
+   0.015
+  ],
+  "obj": [
+   0.0,
+   0.75,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "plate-slide-side-v3": {
+  "goal": [
+   -0.266,
+   0.615,
+   0.0
+  ],
+  "obj": [
+   0.0,
+   0.6,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "plate-slide-v3": {
+  "goal": [
+   0.036,
+   0.881,
+   0.0
+  ],
+  "obj": [
+   0.0,
+   0.6,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "push-back-v3": {
+  "goal": [
+   0.082,
+   0.616,
+   0.02
+  ],
+  "obj": [
+   -0.068,
+   0.844,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "push-v3": {
+  "goal": [
+   0.085,
+   0.883,
+   0.019
+  ],
+  "obj": [
+   0.001,
+   0.692,
+   0.019
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "push-wall-v3": {
+  "goal": [
+   0.018,
+   0.881,
+   0.019
+  ],
+  "obj": [
+   -0.04,
+   0.617,
+   0.019
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "reach-v3": {
+  "goal": [
+   0.085,
+   0.883,
+   0.292
+  ],
+  "obj": [
+   0.001,
+   0.692,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "reach-wall-v3": {
+  "goal": [
+   0.018,
+   0.881,
+   0.228
+  ],
+  "obj": [
+   -0.04,
+   0.617,
+   0.015
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "shelf-place-v3": {
+  "goal": [
+   0.036,
+   0.862,
+   0.3
+  ],
+  "obj": [
+   -0.079,
+   0.535,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "soccer-v3": {
+  "goal": [
+   0.085,
+   0.883,
+   0.0
+  ],
+  "obj": [
+   0.001,
+   0.692,
+   0.03
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "stick-pull-v3": {
+  "goal": [
+   0.418,
+   0.512,
+   0.02
+  ],
+  "obj": [
+   -0.09,
+   0.585,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "stick-push-v3": {
+  "goal": [
+   0.4,
+   0.581,
+   0.132
+  ],
+  "obj": [
+   -0.075,
+   0.594,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "sweep-into-v3": {
+  "goal": [
+   0.0,
+   0.84,
+   0.02
+  ],
+  "obj": [
+   -0.082,
+   0.641,
+   0.07
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "sweep-v3": {
+  "goal": [
+   0.5,
+   0.655,
+   0.01
+  ],
+  "obj": [
+   -0.083,
+   0.655,
+   0.02
+  ],
+  "hand": [
+   0.005,
+   0.601,
+   0.195
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "window-close-v3": {
+  "goal": [
+   0.0,
+   0.833,
+   0.2
+  ],
+  "obj": [
+   0.01,
+   0.738,
+   0.2
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ },
+ "window-open-v3": {
+  "goal": [
+   0.117,
+   0.81,
+   0.16
+  ],
+  "obj": [
+   -0.123,
+   0.715,
+   0.16
+  ],
+  "hand": [
+   0.005,
+   0.4,
+   0.196
+  ],
+  "max_path_length": 500,
+  "success_after_noop": 0.0
+ }
+}
