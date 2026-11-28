@@ -1,0 +1,17 @@
+{
+ "task": "classify_objects_by_language",
+ "instruction": "Put car objects into the left basket, watch objects into the middle basket, and wooden_toy objects into the right basket, then reset the robot arm.",
+ "max_steps": 1100,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

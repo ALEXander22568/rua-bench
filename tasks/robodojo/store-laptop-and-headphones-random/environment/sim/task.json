@@ -1,0 +1,17 @@
+{
+ "task": "store_laptop_and_headphones_random",
+ "instruction": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",
+ "max_steps": 800,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

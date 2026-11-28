@@ -1,0 +1,17 @@
+{
+ "task": "play_stacking_toy",
+ "instruction": "Place all stacking toy pieces onto the correct pegs.",
+ "max_steps": 1200,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

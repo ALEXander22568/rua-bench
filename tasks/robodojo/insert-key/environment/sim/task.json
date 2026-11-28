@@ -1,0 +1,17 @@
+{
+ "task": "insert_key",
+ "instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",
+ "max_steps": 300,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

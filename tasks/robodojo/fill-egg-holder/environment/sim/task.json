@@ -1,0 +1,17 @@
+{
+ "task": "fill_egg_holder",
+ "instruction": "Place the four eggs from the basket into the egg holder, then close the lid.",
+ "max_steps": 700,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

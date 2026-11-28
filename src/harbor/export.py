@@ -26,7 +26,7 @@ RUA = os.path.dirname(HERE)
 PUBLIC = os.path.join(HERE, "public")
 
 # Benches whose sim image is not yet buildable from public sources only.
-NOT_PUBLIC = {"robodojo": "its robot server (robo-server) is not published"}
+NOT_PUBLIC = {}
 
 MAIN_DOCKERFILE = """\
 # The agent's container: a slim Python image with the robot client only. The simulator runs in the `sim` service

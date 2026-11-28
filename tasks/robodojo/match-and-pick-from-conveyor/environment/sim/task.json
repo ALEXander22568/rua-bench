@@ -1,0 +1,17 @@
+{
+ "task": "match_and_pick_from_conveyor",
+ "instruction": "Remember the first object on the conveyor, then pick the matching object when it appears again.",
+ "max_steps": 700,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

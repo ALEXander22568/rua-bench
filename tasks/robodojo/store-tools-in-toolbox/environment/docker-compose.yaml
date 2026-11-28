@@ -1,0 +1,37 @@
+services:
+  main:
+    networks: [default, simnet]
+    depends_on:
+      sim:
+        condition: service_healthy
+  sim:
+    build:
+      context: ./sim
+      secrets: [hf_token]
+    init: true
+    networks: [simnet]
+    cpus: 8
+    mem_limit: 32g
+    shm_size: 8g
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:18765/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      start_period: 3600s
+      retries: 30
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              # the GPU for the simulator: set RUA_GPU to pick another one
+              device_ids: ["${RUA_GPU:-0}"]
+              capabilities: [gpu, compute, utility, graphics, video, display]
+networks:
+  default: {}
+  simnet:
+    internal: true
+secrets:
+  hf_token:
+    # optional: a Hugging Face token for the asset download
+    environment: HF_TOKEN

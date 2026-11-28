@@ -1,0 +1,17 @@
+{
+ "task": "press_by_number",
+ "instruction": "Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",
+ "max_steps": 700,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

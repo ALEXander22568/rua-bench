@@ -4,7 +4,7 @@ Robot-use tasks for coding agents, packaged as [Harbor](https://github.com/laude
 
 In every task an agent controls a simulated robot through one command line tool, `robo`. It sees RGB camera images and the robot's own gripper readings. It gets no object poses, no depth and no camera calibration. Motion commands are metric and per arm: move, move_to, rotate, gripper, home and wait. The simulator plans and executes each one, then returns the new state. Robots that only have motion primitives get pick_place or push instead. Each episode has the benchmark's official step limit. The score is the benchmark's own success check.
 
-1015 tasks from 10 benchmarks:
+1069 tasks from 11 benchmarks:
 
 | Benchmark | Simulator | Tasks | GPU for the simulator |
 |---|---|---:|---|
@@ -15,6 +15,7 @@ In every task an agent controls a simulated robot through one command line tool,
 | MIKASA-Robo | SAPIEN (ManiSkill 3) | 90 | yes |
 | Ravens | PyBullet | 15 | no |
 | RoboCasa | MuJoCo (robosuite) | 317 | no |
+| RoboDojo | Isaac Sim | 54 | yes |
 | robosuite | MuJoCo | 19 | no |
 | RoboWild | Isaac Sim | 341 | yes |
 | VIMA-Bench | PyBullet | 17 | no |
@@ -29,7 +30,7 @@ harbor run -p tasks/robosuite/lift -a claude-code -m <model>
 harbor run -p tasks/robocasa -a codex -m <model> -n 4      # every task of one benchmark
 ```
 
-The first run of a benchmark builds its simulator image. That takes a few minutes for the MuJoCo and PyBullet benchmarks. RoboWild, on Isaac Sim, takes an hour or more and downloads about 18 GB of assets from Hugging Face. Set `HF_TOKEN` before the build to avoid the rate limit on anonymous downloads. Later tasks of the same benchmark reuse those image layers. A GPU simulator uses GPU 0. Set `RUA_GPU` to pick another one:
+The first run of a benchmark builds its simulator image. That takes a few minutes for the MuJoCo and PyBullet benchmarks. RoboWild and RoboDojo, on Isaac Sim, take an hour or more and download about 18 GB and 10 GB of assets from Hugging Face, respectively. Set `HF_TOKEN` before the build to avoid the rate limit on anonymous downloads. Later tasks of the same benchmark reuse those image layers. A GPU simulator uses GPU 0. Set `RUA_GPU` to pick another one:
 
 ```bash
 RUA_GPU=2 harbor run -p tasks/robowild/01-01 -a claude-code -m <model>
@@ -76,7 +77,7 @@ The same calls are available in Python as `from robo import robo`.
 - `src/benches/<benchmark>/`: the simulator image (`Dockerfile`), the adapter that runs one task of the benchmark behind the robot interface (`episode.py`), the script that lists the benchmark's tasks (`catalog.py`, writes `tasks.jsonl`) and the upstream `LICENSE`.
 - `src/sim/`: the robot server that all benchmarks share. It serves the robot interface over HTTP and turns each motion command into the benchmark's own control steps.
 - `src/agent/robo/`: the `robo` client.
-- `src/harbor/`: the exporter. RoboWild's simulator image is in `src/harbor/public/`.
+- `src/harbor/`: the exporter. The RoboWild and RoboDojo simulator images are in `src/harbor/public/`.
 
 To rebuild every task after a change:
 

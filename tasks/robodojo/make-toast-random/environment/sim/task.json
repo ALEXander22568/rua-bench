@@ -1,0 +1,17 @@
+{
+ "task": "make_toast_random",
+ "instruction": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+ "max_steps": 1400,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

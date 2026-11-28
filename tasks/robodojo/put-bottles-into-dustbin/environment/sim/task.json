@@ -1,0 +1,17 @@
+{
+ "task": "put_bottles_into_dustbin",
+ "instruction": "Pick up the bottles and throw them into the dustbin, using handover when needed.",
+ "max_steps": 700,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

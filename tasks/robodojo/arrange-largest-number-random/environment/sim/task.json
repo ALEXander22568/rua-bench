@@ -1,0 +1,17 @@
+{
+ "task": "arrange_largest_number_random",
+ "instruction": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+ "max_steps": 1050,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

@@ -1,0 +1,17 @@
+{
+ "task": "imitate_sorting_sequence",
+ "instruction": "Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",
+ "max_steps": 1600,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

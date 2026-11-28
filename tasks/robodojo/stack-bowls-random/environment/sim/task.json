@@ -1,0 +1,17 @@
+{
+ "task": "stack_bowls_random",
+ "instruction": "Stack the three bowls together.",
+ "max_steps": 800,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

@@ -1,0 +1,17 @@
+{
+ "task": "deposit_coin",
+ "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank.",
+ "max_steps": 300,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

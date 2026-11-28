@@ -1,0 +1,17 @@
+{
+ "task": "cover_blocks",
+ "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",
+ "max_steps": 800,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

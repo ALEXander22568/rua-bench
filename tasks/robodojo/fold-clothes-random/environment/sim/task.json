@@ -1,0 +1,17 @@
+{
+ "task": "fold_clothes_random",
+ "instruction": "Fold the clothes neatly.",
+ "max_steps": 500,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

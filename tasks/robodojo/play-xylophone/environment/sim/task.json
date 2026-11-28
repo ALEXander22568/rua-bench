@@ -1,0 +1,17 @@
+{
+ "task": "play_Xylophone",
+ "instruction": "Pick up the mallet and strike all xylophone keys from left to right.",
+ "max_steps": 500,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

@@ -1,0 +1,17 @@
+{
+ "task": "general_pickup",
+ "instruction": "Pick up the mint green scissors by 10 cm.",
+ "max_steps": 200,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

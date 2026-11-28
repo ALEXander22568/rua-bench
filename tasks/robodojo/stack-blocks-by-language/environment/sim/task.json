@@ -1,0 +1,17 @@
+{
+ "task": "stack_blocks_by_language",
+ "instruction": "stack the blocks from bottom to top in the order of blue, yellow, and orange, then reset the robot arm.",
+ "max_steps": 400,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

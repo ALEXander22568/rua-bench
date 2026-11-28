@@ -1,0 +1,17 @@
+{
+ "task": "sweep_blocks_random",
+ "instruction": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the objects.",
+ "max_steps": 1000,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

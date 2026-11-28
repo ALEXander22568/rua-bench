@@ -1,0 +1,17 @@
+{
+ "task": "pack_objects_into_box_random",
+ "instruction": "Place all the objects into the box with their front sides facing left.",
+ "max_steps": 1300,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

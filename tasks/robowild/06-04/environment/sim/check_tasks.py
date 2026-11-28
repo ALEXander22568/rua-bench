@@ -71,3 +71,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    sys.stdout.flush()
+    os._exit(0)  # some simulators (Isaac Sim) do not return from interpreter shutdown

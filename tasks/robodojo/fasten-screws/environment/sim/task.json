@@ -1,0 +1,17 @@
+{
+ "task": "fasten_screws",
+ "instruction": "Insert and tighten each screw into the nut of the same color.",
+ "max_steps": 1900,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

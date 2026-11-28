@@ -1,0 +1,17 @@
+{
+ "task": "make_kong",
+ "instruction": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",
+ "max_steps": 600,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

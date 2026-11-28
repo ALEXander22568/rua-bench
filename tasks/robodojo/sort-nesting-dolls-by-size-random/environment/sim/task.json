@@ -1,0 +1,17 @@
+{
+ "task": "sort_nesting_dolls_by_size_random",
+ "instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+ "max_steps": 1050,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

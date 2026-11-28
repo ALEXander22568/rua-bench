@@ -1,0 +1,17 @@
+{
+ "task": "pour_balls_into_vase",
+ "instruction": "Pour all the balls from the cup into the vase.",
+ "max_steps": 600,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

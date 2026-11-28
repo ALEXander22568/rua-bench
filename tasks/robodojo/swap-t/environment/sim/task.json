@@ -1,0 +1,17 @@
+{
+ "task": "swap_T",
+ "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",
+ "max_steps": 400,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}

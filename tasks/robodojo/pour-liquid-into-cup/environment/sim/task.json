@@ -1,0 +1,17 @@
+{
+ "task": "pour_liquid_into_cup",
+ "instruction": "Pour the liquid from the bottle into the cup.",
+ "max_steps": 400,
+ "control_freq": 25,
+ "cameras": [
+  "head",
+  "wrist_l",
+  "wrist_r"
+ ],
+ "image_size": [
+  240,
+  320
+ ],
+ "seed": 0,
+ "layout": 0
+}
